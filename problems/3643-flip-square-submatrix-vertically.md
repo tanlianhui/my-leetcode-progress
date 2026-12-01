@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Flip a k×k square inside a grid upside down.
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Build a new grid, mapping row i to its mirror within the square. Time O(m·n), space O(m·n).
 
 ## Notes
 _To add._

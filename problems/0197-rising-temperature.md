@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Find days warmer than the previous calendar day.
 
 ## Accepted solution
 ```sql
@@ -24,7 +24,7 @@ where W1.temperature > W2.temperature
 ```
 
 ## Complexity
-_To add._
+Query: self-join on `DATEDIFF = 1`, then compare temperatures.
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Most ice-cream bars you can buy with a coin budget.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Greedy: sort, buy cheapest first. Time O(n log n), space O(n) worst case for the sort.
 
 ## Notes
 _To add._

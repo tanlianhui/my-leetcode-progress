@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Longest common prefix of a list of strings.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort, then compare only the first and last strings. Time O(n log n · m) for the sort (m = string length), then O(m). Space O(m).
 
 ## Notes
 _To add._

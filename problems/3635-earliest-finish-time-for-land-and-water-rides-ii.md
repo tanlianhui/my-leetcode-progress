@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Same as 3633 with larger inputs.
 
 ## Accepted solution
 ```python
@@ -43,7 +43,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Use the earliest-finishing ride of one type, then try every ride of the other type, both orders. Time O(n + m), space O(1). Leftover `print`.
 
 ## Notes
 _To add._

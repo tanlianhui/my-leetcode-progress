@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Longest subarray where no value appears more than k times.
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sliding window with a frequency map. Time O(n), space O(n).
 
 ## Notes
 _To add._

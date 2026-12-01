@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Max number of 4-person families that fit in cinema rows with some seats reserved.
 
 ## Accepted solution
 ```python
@@ -36,7 +36,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Only rows with reservations are checked against three seat blocks; free rows count 2. Time O(r) for r reservations, space O(r).
 
 ## Notes
 _To add._

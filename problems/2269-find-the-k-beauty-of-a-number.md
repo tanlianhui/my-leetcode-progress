@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count length-k substrings of a number that divide it (k-beauty).
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sliding over the digit string. Time O(d·k), space O(d). Leftover `print`.
 
 ## Notes
 _To add._

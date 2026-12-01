@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Build the first `numRows` rows of Pascal's triangle.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(numRows²), space O(numRows²) for the output.
 
 ## Notes
 _To add._

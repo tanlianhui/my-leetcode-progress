@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+FizzBuzz for 1..n.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(n), space O(n) for the output.
 
 ## Notes
 _To add._

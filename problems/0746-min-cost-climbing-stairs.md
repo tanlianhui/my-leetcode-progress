@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Minimum cost to reach the top of the stairs, paying each step's cost.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+DP from the top down. Time O(n), space O(n).
 
 ## Notes
 _To add._

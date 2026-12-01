@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Shift every element of a 2D grid forward k times.
 
 ## Accepted solution
 ```python
@@ -32,7 +32,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Flatten, rotate by `k % (m·n)`, re-split. Time O(m·n), space O(m·n).
 
 ## Notes
 _To add._

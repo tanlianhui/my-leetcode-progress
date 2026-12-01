@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Odd-id movies whose description isn't "boring", best rating first.
 
 ## Accepted solution
 ```sql
@@ -24,7 +24,7 @@ order by rating desc
 ```
 
 ## Complexity
-_To add._
+Query: filter with `NOT LIKE` and `id % 2 = 1`, `ORDER BY rating DESC`.
 
 ## Notes
 _To add._

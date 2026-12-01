@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Does the array contain any duplicate value?
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Compare set size with list size. Time O(n), space O(n).
 
 ## Notes
 _To add._

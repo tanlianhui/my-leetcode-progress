@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+How many patterns appear as substrings of `word`?
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+`in` check per pattern. Time O(p · |word| · |pattern|) worst case, space O(1).
 
 ## Notes
 _To add._

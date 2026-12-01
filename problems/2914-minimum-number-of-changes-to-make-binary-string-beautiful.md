@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Fewest flips so the binary string splits into equal-character pairs.
 
 ## Accepted solution
 ```python
@@ -24,7 +24,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Check each aligned pair. Time O(n), space O(1).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Lexicographically smallest palindrome rearrangement of a palindrome.
 
 ## Accepted solution
 ```python
@@ -36,7 +36,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Count letters, build the sorted left half, mirror it around the odd centre. Time O(n log n) worst case for sorting keys (≤26), effectively O(n); space O(n).
 
 ## Notes
 _To add._

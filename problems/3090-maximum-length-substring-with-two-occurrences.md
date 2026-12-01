@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Longest substring where each character appears at most twice.
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sliding window with counts. Time O(n), space O(1) (bounded alphabet).
 
 ## Notes
 _To add._

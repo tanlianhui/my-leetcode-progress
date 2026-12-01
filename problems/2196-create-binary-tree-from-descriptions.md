@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Build a binary tree from (parent, child, isLeft) triples and return the root.
 
 ## Accepted solution
 ```python
@@ -51,7 +51,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Node map plus "has a parent" flags. Time O(n), space O(n).
 
 ## Notes
 _To add._

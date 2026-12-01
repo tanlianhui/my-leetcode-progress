@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Countries that are big by area or by population.
 
 ## Accepted solution
 ```sql
@@ -20,7 +20,7 @@ select name, population, area from World where area >= 3000000 or population >= 
 ```
 
 ## Complexity
-_To add._
+Query: single `WHERE` with `OR`.
 
 ## Notes
 _To add._

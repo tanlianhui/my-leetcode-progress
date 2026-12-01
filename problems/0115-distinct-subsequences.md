@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count the distinct subsequences of `s` that equal `t`.
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+2D DP over prefixes. Time O(m·n), space O(m·n).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Find the one number missing from 0..n.
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Expected sum minus actual sum. Time O(n), space O(1).
 
 ## Notes
 _To add._

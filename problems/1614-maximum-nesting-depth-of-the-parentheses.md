@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Maximum nesting depth of a valid parentheses string.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Running depth counter. Time O(n), space O(1).
 
 ## Notes
 _To add._

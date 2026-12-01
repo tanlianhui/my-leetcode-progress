@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Does `n` have only 2, 3 and 5 as prime factors?
 
 ## Accepted solution
 ```python
@@ -32,7 +32,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Divide out 2, 3, 5. Time O(log n), space O(1).
 
 ## Notes
 _To add._

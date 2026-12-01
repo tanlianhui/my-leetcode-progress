@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Sum of integers in [n−k, n+k] that share no set bits with n.
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Check each with `&`. Time O(k), space O(1).
 
 ## Notes
 _To add._

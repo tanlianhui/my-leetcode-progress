@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Are two binary trees identical in shape and values?
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Recursive DFS. Time O(n), space O(h) recursion, h = tree height.
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Smaller angle between a clock's hour and minute hands.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Hour hand moves 30°/hour plus 0.5°/minute, minute hand 6°/minute. Time O(1), space O(1).
 
 ## Notes
 _To add._

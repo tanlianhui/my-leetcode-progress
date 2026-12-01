@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+k-th smallest amount payable using a single coin type repeatedly.
 
 ## Accepted solution
 ```python
@@ -43,7 +43,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Binary search on the answer + inclusion–exclusion count over coin subsets. Time O(2^c · c · log(k·min)), space O(c).
 
 ## Notes
 _To add._

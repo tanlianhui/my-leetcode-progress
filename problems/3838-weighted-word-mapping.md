@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Map each word to a letter by its weight sum mod 26 (reversed alphabet).
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(total characters), space O(w) for the result.
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Drop rows with a missing name.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def dropMissingData(students: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `dropna(subset='name')`.
 
 ## Notes
 _To add._

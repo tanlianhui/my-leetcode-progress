@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Merge two sorted linked lists into one sorted list.
 
 ## Accepted solution
 ```python
@@ -44,7 +44,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(m + n), space O(1): relinks the existing nodes.
 
 ## Notes
 _To add._

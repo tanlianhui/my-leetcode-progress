@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Maximum profit from one buy followed by one sell.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Track the running minimum price. Time O(n), space O(1).
 
 ## Notes
 _To add._

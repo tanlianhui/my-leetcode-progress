@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Is the string a palindrome after lowercasing and keeping only letters and digits?
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(n), space O(n).
 
 ## Notes
 _To add._

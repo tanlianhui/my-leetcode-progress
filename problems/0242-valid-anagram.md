@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Are two strings anagrams of each other?
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Two character counters compared. Time O(n), space O(1) (bounded alphabet).
 
 ## Notes
 _To add._

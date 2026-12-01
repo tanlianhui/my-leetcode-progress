@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+How many times can "balloon" be spelled from the letters of a text?
 
 ## Accepted solution
 ```python
@@ -37,7 +37,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Count the five letters; `l` and `o` need two each. Time O(n), space O(1).
 
 ## Notes
 _To add._

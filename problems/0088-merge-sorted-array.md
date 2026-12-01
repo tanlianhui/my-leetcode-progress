@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Merge sorted `nums2` into sorted `nums1` in place.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Copy then sort. Time O((m+n) log(m+n)), space O(m+n) worst case for the sort.
 
 ## Notes
 _To add._

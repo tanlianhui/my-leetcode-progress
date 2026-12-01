@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Is the integer a palindrome?
 
 ## Accepted solution
 ```python
@@ -24,7 +24,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+String reversal. Time O(d), space O(d), d = number of digits.
 
 ## Notes
 _To add._

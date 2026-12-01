@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count possible messages from a string of phone keypad presses (mod 1e9+7).
 
 ## Accepted solution
 ```python
@@ -37,7 +37,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Split into runs of the same key; tribonacci-style counts for 3-letter keys, 4-step for 7 and 9. Precomputes tables to 10⁵: time O(N + n), space O(N).
 
 ## Notes
 _To add._

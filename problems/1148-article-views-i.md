@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Authors who viewed at least one of their own articles.
 
 ## Accepted solution
 ```sql
@@ -20,7 +20,7 @@ select distinct author_id as id from Views where author_id = viewer_id order by 
 ```
 
 ## Complexity
-_To add._
+Query: filter `author_id = viewer_id`, `DISTINCT`, sort.
 
 ## Notes
 _To add._

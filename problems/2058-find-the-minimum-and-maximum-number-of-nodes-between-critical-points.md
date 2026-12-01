@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Min and max distance between critical points (local minima/maxima) in a linked list.
 
 ## Accepted solution
 ```python
@@ -41,7 +41,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+One pass recording critical indices. Time O(n), space O(c) for c critical points.
 
 ## Notes
 _To add._

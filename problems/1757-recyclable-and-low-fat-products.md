@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Products that are both low-fat and recyclable.
 
 ## Accepted solution
 ```sql
@@ -20,7 +20,7 @@ select product_id from Products where low_fats = "Y" AND recyclable = "Y"
 ```
 
 ## Complexity
-_To add._
+Query: two equality filters.
 
 ## Notes
 _To add._

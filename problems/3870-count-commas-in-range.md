@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Commas needed to write every number from 1 to n (n < 10⁶).
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Every number ≥ 1000 has one comma: `n − 999`. Time O(1), space O(1).
 
 ## Notes
 _To add._

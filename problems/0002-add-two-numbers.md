@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Two numbers are stored as linked lists of digits in reverse order; return their sum in the same form.
 
 ## Accepted solution
 ```python
@@ -41,7 +41,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(max(m, n)), space O(max(m, n)) for the result list (O(1) extra).
 
 ## Notes
 _To add._

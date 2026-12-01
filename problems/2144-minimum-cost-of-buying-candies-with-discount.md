@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Min cost when every third candy (the cheapest of each group) is free.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort descending, skip every third. Time O(n log n), space O(n). Leftover `print`; `sum` shadows the built-in.
 
 ## Notes
 _To add._

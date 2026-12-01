@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Drop rows with duplicate emails, keeping the first.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def dropDuplicateEmails(customers: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `drop_duplicates(subset=['email'])`.
 
 ## Notes
 _To add._

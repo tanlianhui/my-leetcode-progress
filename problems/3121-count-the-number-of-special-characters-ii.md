@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count letters whose every lowercase occurrence comes before the first uppercase one.
 
 ## Accepted solution
 ```python
@@ -36,7 +36,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Store index lists per character, compare max lowercase with min uppercase. Time O(n), space O(n).
 
 ## Notes
 _To add._

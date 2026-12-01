@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count nodes whose value equals the (floored) average of their subtree.
 
 ## Accepted solution
 ```python
@@ -44,7 +44,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Post-order DFS returning (sum, count). Time O(n), space O(h) recursion.
 
 ## Notes
 _To add._

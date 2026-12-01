@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Smallest positive multiple of k not in the array.
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Set + count upward in steps of k. Time O(n), space O(n).
 
 ## Notes
 _To add._

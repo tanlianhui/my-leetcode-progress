@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Is `s` a subsequence of `t`?
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Walk `t`, consume `s` from the front. `s[1:]` copies each time, so time O(|t| + |s|²), space O(|s|). An index pointer would make it O(|t|).
 
 ## Notes
 _To add._

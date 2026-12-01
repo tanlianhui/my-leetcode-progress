@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Return the indices of the two numbers that add up to `target`.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(n), space O(n): one pass with a value → index dict.
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count the 1 bits in an integer's binary form.
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Binary string + `count`. Time O(32) = O(1), space O(1).
 
 ## Notes
 _To add._

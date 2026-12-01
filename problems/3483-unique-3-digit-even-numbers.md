@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count distinct 3-digit even numbers formable from the given digits (each used once).
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Try all ordered triples of positions. Time O(n³), space O(n³) worst case for the set (bounded by 900).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Convert an integer (1–3999) to a Roman numeral.
 
 ## Accepted solution
 ```python
@@ -63,7 +63,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Split into place values and look each up in a table. Time O(1) (at most 4 digits), space O(1).
 
 ## Notes
 _To add._

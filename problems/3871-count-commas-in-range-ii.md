@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Same as 3870 for very large n.
 
 ## Accepted solution
 ```python
@@ -33,7 +33,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Each power of 1000 adds one comma to all numbers above it. Time O(log₁₀₀₀ n), space O(1).
 
 ## Notes
 _To add._

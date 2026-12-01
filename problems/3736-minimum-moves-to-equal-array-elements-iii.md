@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Fewest +1 operations to make all elements equal.
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Raise everything to the max: `max·n − sum`. Time O(n), space O(1).
 
 ## Notes
 _To add._

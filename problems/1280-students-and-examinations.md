@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Exam count for every student × subject pair, including zero.
 
 ## Accepted solution
 ```sql
@@ -31,7 +31,7 @@ order by student_id ASC, su.subject_name ASC
 ```
 
 ## Complexity
-_To add._
+Query: cross join students and subjects, `LEFT JOIN` exams, `COUNT` per pair.
 
 ## Notes
 _To add._

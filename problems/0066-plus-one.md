@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Add one to a non-negative number given as a list of digits.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Builds the integer, adds 1, splits it back. Time O(n) passes (plus big-integer cost), space O(n). Note: it reverses the input list and still has a `print`.
 
 ## Notes
 _To add._

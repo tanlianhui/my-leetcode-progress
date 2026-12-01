@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Average experience (2 decimals) of employees per project.
 
 ## Accepted solution
 ```sql
@@ -24,7 +24,7 @@ GROUP BY p.project_id
 ```
 
 ## Complexity
-_To add._
+Query: join, `GROUP BY project_id`, `ROUND(AVG(...), 2)`.
 
 ## Notes
 _To add._

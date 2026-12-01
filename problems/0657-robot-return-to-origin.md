@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Does a robot end at the origin after its moves?
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Compare counts of U/D and L/R. Time O(n) (four passes), space O(1).
 
 ## Notes
 _To add._

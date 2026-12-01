@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Number of distinct XOR values of triplets from a permutation of 1..n.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Math: for n ≥ 3 every value below the next power of two is reachable. Time O(1), space O(1).
 
 ## Notes
 _To add._

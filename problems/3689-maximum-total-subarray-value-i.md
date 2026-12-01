@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Max total value of k subarrays where a subarray's value is max − min.
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Picking the whole array k times is optimal: k·(max − min). Time O(n), space O(1).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Tweets longer than 15 characters.
 
 ## Accepted solution
 ```sql
@@ -19,7 +19,7 @@ select tweet_id from Tweets where length(content) > 15
 ```
 
 ## Complexity
-_To add._
+Query: filter on `LENGTH(content) > 15`.
 
 ## Notes
 _To add._

@@ -4,6 +4,8 @@ Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each p
 
 **Solved:** 234 (161 Easy · 66 Medium · 7 Hard) · stats as of 2026-12-01
 
+For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
+
 **Legend:** ✅ solved · 🟡 unfinished or follow-up still open · "beats" = LeetCode percentile of my latest accepted submission
 
 To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/export_snippet.js) in the browser console on leetcode.com, move the downloaded file to `data/`, then `python tools/build_from_export.py`.

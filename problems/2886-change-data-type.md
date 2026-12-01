@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Convert the `grade` column to integers.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ def changeDatatype(students: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `astype('int')`.
 
 ## Notes
 _To add._

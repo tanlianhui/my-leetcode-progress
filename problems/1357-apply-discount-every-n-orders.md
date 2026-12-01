@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Design a cashier that applies a discount to every n-th bill.
 
 ## Accepted solution
 ```python
@@ -39,7 +39,7 @@ class Cashier:
 ```
 
 ## Complexity
-_To add._
+Price dict built once. `getBill` is O(k) for k items; space O(p) for the price table.
 
 ## Notes
 _To add._

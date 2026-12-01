@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can all elements be made the same parity (version II)?
 
 ## Accepted solution
 ```python
@@ -24,7 +24,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Possible if the smallest is odd or all are even. Time O(n), space O(1).
 
 ## Notes
 _To add._

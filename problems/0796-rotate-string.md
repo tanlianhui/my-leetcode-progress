@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can `s` become `goal` by rotating it?
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Try every rotation. Time O(n²), space O(n).
 
 ## Notes
 _To add._

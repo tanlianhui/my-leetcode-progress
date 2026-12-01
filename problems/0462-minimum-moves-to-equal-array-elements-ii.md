@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Fewest ±1 moves to make all elements equal.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Move everything to the median. `median` sorts: time O(n log n), space O(n).
 
 ## Notes
 _To add._

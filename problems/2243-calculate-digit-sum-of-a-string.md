@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Repeatedly replace each k-sized group of digits by its digit sum until length ≤ k.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Each round shrinks the string. Time O(n) per round, O(n log n)-ish total; space O(n).
 
 ## Notes
 _To add._

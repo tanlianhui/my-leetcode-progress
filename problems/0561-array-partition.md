@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Pair up 2n numbers to maximise the sum of each pair's minimum.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort and sum every other element. Time O(n log n), space O(n) worst case for the sort.
 
 ## Notes
 _To add._

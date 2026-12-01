@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Product name, year and price for each sale.
 
 ## Accepted solution
 ```sql
@@ -23,7 +23,7 @@ on s.product_id = p.product_id
 ```
 
 ## Complexity
-_To add._
+Query: join Sales to Product on `product_id`.
 
 ## Notes
 _To add._

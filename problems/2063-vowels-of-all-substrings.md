@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Total number of vowels across all substrings.
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Each vowel at i appears in `(i+1)·(n−i)` substrings. Time O(n), space O(1).
 
 ## Notes
 _To add._

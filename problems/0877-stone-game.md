@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Two players take piles from either end; does the first player win?
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Always true: with an even number of piles, the first player can take all even- or all odd-indexed piles. Time O(1), space O(1).
 
 ## Notes
 _To add._

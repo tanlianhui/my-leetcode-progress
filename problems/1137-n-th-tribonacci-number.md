@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+n-th Tribonacci number (each term is the sum of the previous three).
 
 ## Accepted solution
 ```python
@@ -24,7 +24,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Bottom-up list. Time O(n), space O(n).
 
 ## Notes
 _To add._

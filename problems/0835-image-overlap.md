@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Largest overlap of 1s between two binary images under translation.
 
 ## Accepted solution
 ```python
@@ -35,7 +35,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Count every (shift) between pairs of 1-cells. Time O(a·b) where a, b are the counts of 1s (O(n⁴) worst), space O(n²) shifts.
 
 ## Notes
 _To add._

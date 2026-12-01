@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Add a `bonus` column equal to twice the salary.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ def createBonusColumn(employees: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: vectorised column arithmetic.
 
 ## Notes
 _To add._

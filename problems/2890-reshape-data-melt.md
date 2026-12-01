@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Unpivot quarterly sales columns into rows.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def meltTable(report: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `melt(id_vars, value_vars, var_name, value_name)`.
 
 ## Notes
 _To add._

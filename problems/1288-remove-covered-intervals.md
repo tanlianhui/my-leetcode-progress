@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count intervals that aren't covered by another interval.
 
 ## Accepted solution
 ```python
@@ -35,7 +35,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Compare every pair, removing covered ones from a copy. Time O(n³) worst case (`in`/`remove` on a list inside an O(n²) loop), space O(n). Sorting first gives O(n log n).
 
 ## Notes
 _To add._

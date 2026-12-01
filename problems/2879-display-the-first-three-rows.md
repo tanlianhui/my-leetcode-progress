@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+First three rows of a DataFrame.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def selectFirstRows(employees: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: slicing `[:3]` (or `.head(3)`).
 
 ## Notes
 _To add._

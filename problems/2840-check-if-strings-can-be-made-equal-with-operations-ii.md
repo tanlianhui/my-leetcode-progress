@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can two strings be made equal by swapping characters at same-parity positions?
 
 ## Accepted solution
 ```python
@@ -32,7 +32,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Compare sorted even- and odd-index characters. Time O(n log n), space O(n).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Min key presses to type a word, remapping letters to 8 keys freely.
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Count letters, sort by frequency, give the most frequent the cheapest slots. Time O(n + 26 log 26) = O(n), space O(1).
 
 ## Notes
 _To add._

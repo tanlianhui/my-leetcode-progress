@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Name and age of the student with id 101.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def selectData(students: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: boolean filter with `.loc`, then select columns.
 
 ## Notes
 _To add._

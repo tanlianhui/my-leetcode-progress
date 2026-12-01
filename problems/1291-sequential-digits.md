@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+All numbers in [low, high] whose digits increase by exactly 1 (e.g. 1234).
 
 ## Accepted solution
 ```python
@@ -38,7 +38,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Generate all 36 such numbers, filter, sort. Time O(1) (fixed candidate set), space O(1).
 
 ## Notes
 _To add._

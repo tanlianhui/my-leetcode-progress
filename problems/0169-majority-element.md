@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Find the element that appears more than n/2 times.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort and take the middle. Time O(n log n), space O(n) worst case for the sort.
 
 ## Notes
 _To add._

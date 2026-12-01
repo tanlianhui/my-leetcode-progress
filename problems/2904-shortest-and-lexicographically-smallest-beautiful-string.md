@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Shortest, then lexicographically smallest, substring with exactly k ones.
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Try every start and extend until k ones; slicing and `count` make it time O(n³) worst case, space O(n).
 
 ## Notes
 _To add._

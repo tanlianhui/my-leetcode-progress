@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Rotate a linked list to the right by `k` places.
 
 ## Accepted solution
 ```python
@@ -49,7 +49,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Find the length and tail, then cut at position `n - k % n`. Time O(n), space O(1).
 
 ## Notes
 _To add._

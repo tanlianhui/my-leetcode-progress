@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Indices where `target` sits after sorting the array.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort, then scan. Time O(n log n); counting smaller/equal elements would be O(n).
 
 ## Notes
 _To add._

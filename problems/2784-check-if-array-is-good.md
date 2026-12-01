@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Is the array a permutation of [1..n−1] with n appearing twice?
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort and compare to the expected list. Time O(n log n), space O(n).
 
 ## Notes
 _To add._

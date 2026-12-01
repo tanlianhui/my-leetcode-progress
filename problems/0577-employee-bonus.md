@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Employees with a bonus under 1000 or no bonus.
 
 ## Accepted solution
 ```sql
@@ -24,7 +24,7 @@ where b.bonus < 1000 or b.bonus is null
 ```
 
 ## Complexity
-_To add._
+Query: `LEFT JOIN` bonus, filter `< 1000 OR IS NULL`.
 
 ## Notes
 _To add._

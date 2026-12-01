@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Convert a column number to its Excel title (1 → A, 28 → AB).
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Bijective base 26. Time O(log₂₆ n), space O(log₂₆ n).
 
 ## Notes
 _To add._

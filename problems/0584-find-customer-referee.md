@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Customers not referred by customer 2.
 
 ## Accepted solution
 ```sql
@@ -19,7 +19,7 @@ select name from Customer where referee_id != 2 or referee_id is null
 ```
 
 ## Complexity
-_To add._
+Query: filter `!= 2 OR IS NULL` (NULL fails `!=` on its own).
 
 ## Notes
 _To add._

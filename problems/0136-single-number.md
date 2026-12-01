@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Every number appears twice except one; find it.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+List `in` / `remove` make it time O(n²), space O(n). (XOR would give O(n) time, O(1) space; see LC389.)
 
 ## Notes
 _To add._

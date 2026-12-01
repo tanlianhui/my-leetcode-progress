@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Index of the first occurrence of `needle` in `haystack`, or -1.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Slice-compare at each position. Time O(n·m), space O(m). The leftover `print` adds O(n) output per iteration.
 
 ## Notes
 _To add._

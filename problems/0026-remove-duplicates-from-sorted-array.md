@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Remove duplicates in place from a sorted array; return how many unique values remain.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Read/write pointers. Time O(n), space O(1).
 
 ## Notes
 _To add._

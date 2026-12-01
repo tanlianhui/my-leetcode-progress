@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Same as 3740 with larger inputs.
 
 ## Accepted solution
 ```python
@@ -38,7 +38,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Index lists per value, consecutive triples. Time O(n), space O(n).
 
 ## Notes
 _To add._

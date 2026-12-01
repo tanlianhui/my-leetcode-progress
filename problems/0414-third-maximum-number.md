@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Third largest distinct value, or the largest if fewer than three exist.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Dedupe and sort. Time O(n log n), space O(n).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Min (max − min) after changing two elements.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort, then try the three ways to drop two extremes. Time O(n log n), space O(n) worst case for the sort.
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Furthest distance from the origin when `_` can be L or R.
 
 ## Accepted solution
 ```python
@@ -26,7 +26,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+|R − L| + count of `_`. Time O(n), space O(n) for the list copy.
 
 ## Notes
 _To add._

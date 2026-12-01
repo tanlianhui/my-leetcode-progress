@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Add two binary strings.
 
 ## Accepted solution
 ```python
@@ -44,7 +44,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Pad to equal length, add right to left with a carry. Time O(n), space O(n), n = longer length.
 
 ## Notes
 _To add._

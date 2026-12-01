@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Remove every copy of `val` in place; return the new length.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Write pointer. Time O(n), space O(1).
 
 ## Notes
 _To add._

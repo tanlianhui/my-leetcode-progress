@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Is a word's capitalisation valid (all caps, all lower, or only the first letter capital)?
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(n), space O(n) for the case-converted copies.
 
 ## Notes
 _To add._

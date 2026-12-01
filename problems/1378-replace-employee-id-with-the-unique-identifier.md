@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Show each employee's unique ID (or NULL) with their name.
 
 ## Accepted solution
 ```sql
@@ -23,7 +23,7 @@ on e.id = euni.id
 ```
 
 ## Complexity
-_To add._
+Query: `LEFT JOIN` on `id`.
 
 ## Notes
 _To add._

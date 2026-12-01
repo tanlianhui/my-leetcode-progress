@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+For each index, |sum of left part − sum of right part|.
 
 ## Accepted solution
 ```python
@@ -35,7 +35,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Slices are re-summed each time: time O(n²), space O(n). Running prefix sums would make it O(n).
 
 ## Notes
 _To add._

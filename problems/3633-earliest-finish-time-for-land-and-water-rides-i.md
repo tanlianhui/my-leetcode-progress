@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Earliest finish riding one land and one water ride in either order.
 
 ## Accepted solution
 ```python
@@ -44,7 +44,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Try every pair both ways. Time O(n·m), space O(1).
 
 ## Notes
 _To add._

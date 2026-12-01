@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count zig-zag arrays of length n with values in [l, r] (mod 1e9+7).
 
 ## Accepted solution
 ```python
@@ -47,7 +47,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+DP on last value and direction, using prefix/suffix sums per step. Time O(n·(r−l)), space O(r−l).
 
 ## Notes
 _To add._

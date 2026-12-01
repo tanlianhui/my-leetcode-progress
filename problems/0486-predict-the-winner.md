@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Two players take from either end; can player 1 finish with at least as much as player 2?
 
 ## Accepted solution
 ```python
@@ -33,7 +33,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Interval DP on score difference. Time O(n²), space O(n²).
 
 ## Notes
 _To add._

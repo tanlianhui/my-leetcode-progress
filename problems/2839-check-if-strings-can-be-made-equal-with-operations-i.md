@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can two 4-character strings be made equal by swapping positions two apart?
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Try the swaps. Time O(1), space O(1).
 
 ## Notes
 _To add._

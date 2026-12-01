@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Return the DataFrame's [rows, columns].
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def getDataframeSize(players: pd.DataFrame) -> List[int]:
 ```
 
 ## Complexity
-_To add._
+Pandas: `.shape`.
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Build a DataFrame from a list of rows with given column names.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def createDataframe(student_data: List[List[int]]) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `pd.DataFrame(data, columns=...)`.
 
 ## Notes
 _To add._

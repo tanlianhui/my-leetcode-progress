@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can the string be built by repeating one of its substrings?
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Look for `s` inside `(s+s)[1:-1]`. Time O(n) on average for the search (worst case O(n²)), space O(n).
 
 ## Notes
 _To add._

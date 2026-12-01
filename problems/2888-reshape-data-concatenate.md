@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Stack two DataFrames vertically.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def concatenateTables(df1: pd.DataFrame, df2: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `pd.concat`.
 
 ## Notes
 _To add._

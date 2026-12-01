@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Build an m×n grid with exactly one path from top-left to bottom-right.
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Open top row, then a single open column on the right. Time O(m·n), space O(m·n).
 
 ## Notes
 _To add._

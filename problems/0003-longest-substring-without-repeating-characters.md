@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Length of the longest substring with no repeated characters.
 
 ## Accepted solution
 ```python
@@ -34,7 +34,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sliding window with a set. Time O(n): each character enters and leaves the set at most once. Space O(min(n, alphabet)).
 
 ## Notes
 _To add._

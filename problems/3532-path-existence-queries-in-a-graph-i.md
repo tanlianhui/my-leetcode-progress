@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can node a reach node b, where neighbours in sorted `nums` connect if they differ by ≤ maxDiff?
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Label consecutive "islands" in one pass, then compare labels per query. Time O(n + q), space O(n).
 
 ## Notes
 _To add._

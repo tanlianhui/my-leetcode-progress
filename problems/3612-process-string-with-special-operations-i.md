@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Build a string where letters append, `#` duplicates, `%` reverses, `*` deletes the last char.
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Direct simulation. Time O(final length × ops) worst case from copying, space O(final length).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Number of 1 bits for every number from 0 to n.
 
 ## Accepted solution
 ```python
@@ -39,7 +39,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+DP: `bits(i) = bits(i >> 1) + (i & 1)`. Time O(n), space O(n) for the output.
 
 ## Notes
 _To add._

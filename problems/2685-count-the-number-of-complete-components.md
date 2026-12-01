@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count connected components that are complete graphs.
 
 ## Accepted solution
 ```python
@@ -55,7 +55,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+DFS labels components; a component is complete when edges = v(v−1)/2. Time O(n + e), space O(n + e).
 
 ## Notes
 _To add._

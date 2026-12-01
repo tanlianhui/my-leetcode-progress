@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Apply range-with-step multiply queries, then XOR all values.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Direct simulation. Time O(q · n / step) worst case, space O(1).
 
 ## Notes
 _To add._

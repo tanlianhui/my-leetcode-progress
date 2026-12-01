@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Does a string of words follow a letter pattern one-to-one?
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Two dicts (letter → word, word → letter). Time O(n), space O(n).
 
 ## Notes
 _To add._

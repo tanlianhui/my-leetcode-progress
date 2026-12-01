@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Same as 3903 with larger inputs.
 
 ## Accepted solution
 ```python
@@ -34,7 +34,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Precompute prefix max and suffix min. Time O(n), space O(n).
 
 ## Notes
 _To add._

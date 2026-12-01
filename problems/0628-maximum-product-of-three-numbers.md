@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Largest product of any three numbers.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort; the answer is the top three, or the top one times the two most negative. Time O(n log n), space O(n) worst case for the sort.
 
 ## Notes
 _To add._

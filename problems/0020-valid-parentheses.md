@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Check that brackets `()[]{}` are balanced and correctly nested.
 
 ## Accepted solution
 ```python
@@ -38,7 +38,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Stack. Time O(n), space O(n).
 
 ## Notes
 _To add._

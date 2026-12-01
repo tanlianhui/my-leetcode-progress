@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Smallest distance from `start` to any index holding `target`.
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Single scan. Time O(n), space O(1).
 
 ## Notes
 _To add._

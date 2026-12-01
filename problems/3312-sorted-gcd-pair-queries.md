@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Answer queries for the k-th value in the sorted list of all pairwise GCDs.
 
 ## Accepted solution
 ```python
@@ -54,7 +54,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Count pairs divisible by g, subtract multiples (inclusion–exclusion from the top), prefix sums, then binary search per query. Time O(M log M + q log M), space O(M), M = max value.
 
 ## Notes
 _To add._

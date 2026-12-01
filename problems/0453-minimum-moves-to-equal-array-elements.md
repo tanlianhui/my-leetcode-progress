@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Fewest moves to make all elements equal, where a move adds 1 to n−1 elements.
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Equivalent to lowering one element: `sum − min·n`. Time O(n), space O(1).
 
 ## Notes
 _To add._

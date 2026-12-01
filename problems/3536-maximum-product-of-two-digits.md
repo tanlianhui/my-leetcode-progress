@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Largest product of two digits of n.
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Track the top two digits. Time O(d), space O(1).
 
 ## Notes
 _To add._

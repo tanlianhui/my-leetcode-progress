@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Two players fill `?` digits; can Alice keep the two halves' sums unequal?
 
 ## Accepted solution
 ```python
@@ -39,7 +39,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Parity and sum argument on digits and `?` counts. Time O(n), space O(n). Leftover `print`.
 
 ## Notes
 _To add._

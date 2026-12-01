@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+GCD of the sum of the first n odd numbers and of the first n even numbers.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Closed forms n² and n(n+1). Time O(log n), space O(1).
 
 ## Notes
 _To add._

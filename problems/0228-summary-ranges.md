@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Summarise a sorted unique array as ranges like `"0->2"`.
 
 ## Accepted solution
 ```python
@@ -34,7 +34,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+One pass tracking the previous value. Time O(n), space O(n) for the output. Leftover `print` inside the loop.
 
 ## Notes
 _To add._

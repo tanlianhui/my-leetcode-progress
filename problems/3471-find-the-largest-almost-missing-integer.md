@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Largest integer that appears in exactly one size-k subarray.
 
 ## Accepted solution
 ```python
@@ -33,7 +33,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Case analysis: k = n, k = 1, otherwise only the ends qualify. Time O(n), space O(n).
 
 ## Notes
 _To add._

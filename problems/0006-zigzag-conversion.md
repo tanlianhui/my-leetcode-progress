@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Write the string in a zigzag across `numRows` rows, then read it row by row.
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(n), space O(n).
 
 ## Notes
 _To add._

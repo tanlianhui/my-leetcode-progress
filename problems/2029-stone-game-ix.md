@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Stone game where the running sum must avoid multiples of 3; does Alice win?
 
 ## Accepted solution
 ```python
@@ -55,7 +55,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Count stones by value mod 3, then case analysis. Time O(n), space O(1). Leftover `print`.
 
 ## Notes
 _To add._

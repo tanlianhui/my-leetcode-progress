@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Players remove 10, 9, 8, … stones in turn; does Alice win?
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Simulate until the next move is impossible. Time O(1) (at most 10 turns), space O(1).
 
 ## Notes
 _To add._

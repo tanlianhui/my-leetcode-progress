@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Rename columns.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ def renameColumns(students: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `rename(columns={...})`.
 
 ## Notes
 _To add._

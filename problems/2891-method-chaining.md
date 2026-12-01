@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Names of animals over 100 kg, heaviest first.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def findHeavyAnimals(animals: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: filter → `sort_values` → column selection in one chain.
 
 ## Notes
 _To add._

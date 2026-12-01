@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Split every number into its digits, keeping order.
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+String conversion. Time O(total digits), space O(total digits).
 
 ## Notes
 _To add._

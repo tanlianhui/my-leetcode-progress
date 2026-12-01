@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Fill missing quantities with 0.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ def fillMissingValues(products: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `fillna(0)` on one column.
 
 ## Notes
 _To add._

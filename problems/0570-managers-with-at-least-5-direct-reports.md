@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Managers with at least five direct reports.
 
 ## Accepted solution
 ```sql
@@ -25,7 +25,7 @@ having count(e1.id)>=5
 ```
 
 ## Complexity
-_To add._
+Query: self-join employee → manager, `GROUP BY` manager, `HAVING COUNT >= 5`.
 
 ## Notes
 _To add._

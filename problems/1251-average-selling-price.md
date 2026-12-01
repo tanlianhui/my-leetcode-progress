@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Average selling price per product, weighting by units within each price period.
 
 ## Accepted solution
 ```sql
@@ -28,7 +28,7 @@ GROUP BY p.product_id
 ```
 
 ## Complexity
-_To add._
+Query: `LEFT JOIN` on product and date range, `SUM(price·units)/SUM(units)`, `IFNULL` for unsold products.
 
 ## Notes
 _To add._

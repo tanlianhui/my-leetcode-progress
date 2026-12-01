@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Replace each value with its rank among the distinct values.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Dedupe, sort, map value → rank. Time O(n log n), space O(n).
 
 ## Notes
 _To add._

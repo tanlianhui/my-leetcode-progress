@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Count subarrays where `target` is a strict majority.
 
 ## Accepted solution
 ```python
@@ -32,7 +32,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Try every start with a running +1/−1 balance. Time O(n²), space O(1).
 
 ## Notes
 _To add._

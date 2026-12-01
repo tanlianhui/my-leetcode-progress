@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Concatenate n's non-zero digits into x and return x × (sum of those digits).
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(d), space O(d).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Reverse the digits of a 32-bit signed integer; return 0 if the result overflows.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+String reversal. Time O(d), space O(d), d = number of digits.
 
 ## Notes
 _To add._

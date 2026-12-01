@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Max of `(a−1)·(b−1)` over two different elements.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort and take the top two. Time O(n log n); one pass tracking the top two would be O(n).
 
 ## Notes
 _To add._

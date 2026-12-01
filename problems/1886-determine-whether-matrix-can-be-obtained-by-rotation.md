@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can `mat` be rotated in 90° steps to equal `target`?
 
 ## Accepted solution
 ```python
@@ -32,7 +32,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Try up to four rotations. Time O(n²), space O(n²). Leftover `print` inside the double loop.
 
 ## Notes
 _To add._

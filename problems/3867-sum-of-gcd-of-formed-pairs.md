@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Sum of GCDs of pairs formed from sorted prefix-GCD values (smallest with largest).
 
 ## Accepted solution
 ```python
@@ -34,7 +34,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Prefix GCD with the running max, sort, pair from both ends. Time O(n log n), space O(n).
 
 ## Notes
 _To add._

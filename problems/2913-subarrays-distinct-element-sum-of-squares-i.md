@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Sum over all subarrays of (number of distinct values)².
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Builds a set per subarray. Time O(n³), space O(n); n ≤ 100 so it passes.
 
 ## Notes
 _To add._

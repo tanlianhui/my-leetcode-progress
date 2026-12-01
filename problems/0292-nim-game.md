@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Nim with 1–3 stones per turn: can the first player win?
 
 ## Accepted solution
 ```python
@@ -21,7 +21,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Lose exactly when `n % 4 == 0`. Time O(1), space O(1).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Average processing time per machine.
 
 ## Accepted solution
 ```sql
@@ -27,7 +27,7 @@ GROUP BY s.machine_id
 ```
 
 ## Complexity
-_To add._
+Query: self-join start and end rows on machine (and process), `AVG(end − start)`.
 
 ## Notes
 _To add._

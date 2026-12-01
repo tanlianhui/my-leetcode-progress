@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Total count of peaks and valleys across the digits of every number in [num1, num2].
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Check each number's interior digits. Time O((num2 − num1) · d), space O(d).
 
 ## Notes
 _To add._

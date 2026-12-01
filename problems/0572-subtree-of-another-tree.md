@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Is one tree a subtree of another?
 
 ## Accepted solution
 ```python
@@ -46,7 +46,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+For each matching root value, compare whole trees. Time O(m·n) worst case, space O(h) recursion.
 
 ## Notes
 _To add._

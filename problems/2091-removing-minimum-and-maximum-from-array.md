@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Fewest deletions from either end to remove both the min and the max.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Three cases (both from left, both from right, one each). Time O(n), space O(1).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Double every salary.
 
 ## Accepted solution
 ```python
@@ -23,7 +23,7 @@ def modifySalaryColumn(employees: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: in-place column update.
 
 ## Notes
 _To add._

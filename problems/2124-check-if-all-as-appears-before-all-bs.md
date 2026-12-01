@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Does every `a` appear before every `b`?
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Flag once a `b` is seen. Time O(n), space O(1).
 
 ## Notes
 _To add._

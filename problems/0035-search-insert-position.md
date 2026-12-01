@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Index of `target` in a sorted array, or where it would be inserted.
 
 ## Accepted solution
 ```python
@@ -24,7 +24,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+`in` + `sort` + `index`: time O(n log n) when inserting, O(n) otherwise. Binary search would make it O(log n).
 
 ## Notes
 _To add._

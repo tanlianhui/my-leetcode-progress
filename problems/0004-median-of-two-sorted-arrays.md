@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Median of two sorted arrays.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Merge + sort: time O((m+n) log(m+n)), space O(m+n). (The problem's follow-up asks for O(log(m+n)).)
 
 ## Notes
 _To add._

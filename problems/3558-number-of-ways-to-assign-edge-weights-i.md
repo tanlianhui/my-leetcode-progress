@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Ways to assign weights 1/2 to edges so a deepest root-to-node path has odd total.
 
 ## Accepted solution
 ```python
@@ -40,7 +40,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+DFS for max depth D; answer 2^(D−1). Time O(n), space O(n) (recursion + adjacency).
 
 ## Notes
 _To add._

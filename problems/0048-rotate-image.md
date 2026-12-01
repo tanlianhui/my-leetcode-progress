@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Rotate an n×n matrix 90° clockwise in place.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Transpose, then reverse each row. Time O(n²), space O(1).
 
 ## Notes
 _To add._

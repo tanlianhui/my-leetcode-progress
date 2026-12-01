@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Number of ways to climb `n` stairs taking 1 or 2 steps at a time.
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Bottom-up DP (Fibonacci). Time O(n), space O(n); two variables would make it O(1).
 
 ## Notes
 _To add._

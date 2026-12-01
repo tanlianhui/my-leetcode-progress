@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Same operations as 3612, but return only the k-th character of a possibly huge result.
 
 ## Accepted solution
 ```python
@@ -50,7 +50,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Track only lengths forward, then walk the operations backwards mapping k. Time O(n), space O(1).
 
 ## Notes
 _To add._

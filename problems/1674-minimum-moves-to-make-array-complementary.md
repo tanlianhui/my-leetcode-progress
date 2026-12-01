@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Fewest changes so every mirrored pair sums to the same value.
 
 ## Accepted solution
 ```python
@@ -51,7 +51,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Difference array over possible target sums, then prefix sum. Time O(n + limit), space O(limit).
 
 ## Notes
 _To add._

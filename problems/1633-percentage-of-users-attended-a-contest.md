@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Percentage of all users registered for each contest.
 
 ## Accepted solution
 ```sql
@@ -25,7 +25,7 @@ ORDER BY percentage DESC, r.contest_id ASC;
 ```
 
 ## Complexity
-_To add._
+Query: `COUNT(DISTINCT user_id)` per contest over a subquery total, rounded, sorted.
 
 ## Notes
 _To add._

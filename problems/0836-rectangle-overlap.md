@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Do two axis-aligned rectangles overlap with positive area?
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Check the four separating conditions. Time O(1), space O(1).
 
 ## Notes
 _To add._

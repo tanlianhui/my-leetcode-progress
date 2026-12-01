@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Maximum twin sum (i-th node + i-th from the end) in an even-length list.
 
 ## Accepted solution
 ```python
@@ -36,7 +36,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Copy values into a list, pair from both ends. Time O(n), space O(n).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Players remove a square number of stones; can the first player win?
 
 ## Accepted solution
 ```python
@@ -34,7 +34,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Game DP: a state wins if some square move leads to a losing state. Precomputed for all n: time O(N·√N), space O(N).
 
 ## Notes
 _To add._

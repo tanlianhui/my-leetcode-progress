@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Longest palindromic substring.
 
 ## Accepted solution
 ```python
@@ -51,7 +51,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Expand around every centre (odd and even). Time O(n²), space O(n) for the result string.
 
 ## Notes
 _To add._

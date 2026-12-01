@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Per query name: average quality and percentage of poor ratings.
 
 ## Accepted solution
 ```sql
@@ -25,7 +25,7 @@ GROUP BY query_name
 ```
 
 ## Complexity
-_To add._
+Query: `GROUP BY query_name` with `AVG` of ratio and of an `IF` flag.
 
 ## Notes
 _To add._

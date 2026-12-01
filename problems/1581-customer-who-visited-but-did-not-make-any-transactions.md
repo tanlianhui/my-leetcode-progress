@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Customers with visits that had no transaction, and how many.
 
 ## Accepted solution
 ```sql
@@ -25,7 +25,7 @@ GROUP BY customer_id
 ```
 
 ## Complexity
-_To add._
+Query: `LEFT JOIN` transactions, keep `NULL`s, `GROUP BY customer_id`.
 
 ## Notes
 _To add._

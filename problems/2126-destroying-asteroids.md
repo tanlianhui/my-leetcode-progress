@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Can a planet absorb every asteroid if it grows with each one it beats?
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Greedy: sort, absorb smallest first. Time O(n log n), space O(n) worst case for the sort.
 
 ## Notes
 _To add._

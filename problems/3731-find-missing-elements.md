@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Numbers missing between the array's min and max.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+`not in nums` on a list: time O(n·R) for range R, space O(n). A set would make it O(n + R).
 
 ## Notes
 _To add._

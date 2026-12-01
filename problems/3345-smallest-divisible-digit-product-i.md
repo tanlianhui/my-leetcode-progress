@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Smallest number ≥ n whose digit product is divisible by t.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Check at most 10 candidates (one of them contains a 0). Time O(1), space O(1).
 
 ## Notes
 _To add._

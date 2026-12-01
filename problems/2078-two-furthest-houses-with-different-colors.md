@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Largest distance between two houses with different colours.
 
 ## Accepted solution
 ```python
@@ -32,7 +32,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+The answer involves the first or last house; scan from each end. Time O(n), space O(1). Leftover `print`.
 
 ## Notes
 _To add._

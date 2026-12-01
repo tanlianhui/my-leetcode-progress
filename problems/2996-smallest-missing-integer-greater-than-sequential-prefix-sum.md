@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Smallest missing integer ≥ the sum of the longest sequential prefix.
 
 ## Accepted solution
 ```python
@@ -32,7 +32,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+`not in nums` is a list scan per step: time O(n²) worst case, space O(n). A set would make lookups O(1).
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Answer the 3754 operation for many substrings of a digit string (mod 1e9+7).
 
 ## Accepted solution
 ```python
@@ -61,7 +61,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Positions of non-zero digits + prefix sums + prefix "number value" with powers of 10; binary search each query's range. Time O(n + q log n), space O(n).
 
 ## Notes
 _To add._

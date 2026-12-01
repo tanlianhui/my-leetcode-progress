@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Pivot temperatures: months as rows, cities as columns.
 
 ## Accepted solution
 ```python
@@ -22,7 +22,7 @@ def pivotTable(weather: pd.DataFrame) -> pd.DataFrame:
 ```
 
 ## Complexity
-_To add._
+Pandas: `pivot(index, columns, values)`.
 
 ## Notes
 _To add._

@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Smallest index where max(prefix) − min(suffix) ≤ k.
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Recomputes max/min of slices per index. Time O(n²), space O(n).
 
 ## Notes
 _To add._

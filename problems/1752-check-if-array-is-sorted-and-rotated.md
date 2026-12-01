@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Is the array a sorted array rotated by some amount?
 
 ## Accepted solution
 ```python
@@ -31,7 +31,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Compare against every rotation of the sorted copy. Time O(n²), space O(n). Counting "drops" would be O(n).
 
 ## Notes
 _To add._

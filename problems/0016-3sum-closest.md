@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Find three numbers whose sum is closest to `target`.
 
 ## Accepted solution
 ```python
@@ -35,7 +35,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Sort + two pointers for each first index. Time O(n²), space O(1) extra.
 
 ## Notes
 _To add._

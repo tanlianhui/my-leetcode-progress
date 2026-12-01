@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Longest subsequence with non-zero XOR.
 
 ## Accepted solution
 ```python
@@ -25,7 +25,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+All zeros → 0; else whole array if its XOR ≠ 0, otherwise drop one element. Time O(n), space O(1).
 
 ## Notes
 _To add._

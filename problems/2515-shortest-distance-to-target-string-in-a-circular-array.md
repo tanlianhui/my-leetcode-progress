@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Shortest circular distance from `startIndex` to any `target` word.
 
 ## Accepted solution
 ```python
@@ -27,7 +27,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Search outward in both directions over a tripled list. Time O(n), space O(n).
 
 ## Notes
 _To add._

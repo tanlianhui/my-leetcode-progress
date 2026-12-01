@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Convert a Roman numeral to an integer.
 
 ## Accepted solution
 ```python
@@ -29,7 +29,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Scan from the right; subtract a symbol when it is smaller than the one after it. Time O(n), space O(n) for the reversed copy.
 
 ## Notes
 _To add._

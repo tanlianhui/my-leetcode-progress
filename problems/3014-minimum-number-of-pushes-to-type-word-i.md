@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Min key presses to type a word of distinct letters with 8 remappable keys.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Formula by length bracket (8 letters per press level). Time O(1), space O(1).
 
 ## Notes
 _To add._

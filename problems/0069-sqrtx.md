@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Integer square root (rounded down) without built-ins.
 
 ## Accepted solution
 ```python
@@ -30,7 +30,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Binary search over 1..x. Time O(log x), space O(1).
 
 ## Notes
 _To add._

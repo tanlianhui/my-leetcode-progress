@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Min distance of a triple of equal elements, where distance is 2 × (last − first index).
 
 ## Accepted solution
 ```python
@@ -40,7 +40,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Group indices by value, check consecutive triples. Time O(n), space O(n). Leftover `print`s.
 
 ## Notes
 _To add._

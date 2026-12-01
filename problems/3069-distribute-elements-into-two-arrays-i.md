@@ -11,7 +11,7 @@
 <!-- stats:end -->
 
 ## Summary
-_To add, in my own words._
+Distribute numbers into two arrays by comparing their last elements, then concatenate.
 
 ## Accepted solution
 ```python
@@ -28,7 +28,7 @@ class Solution:
 ```
 
 ## Complexity
-_To add._
+Time O(n), space O(n).
 
 ## Notes
 _To add._
