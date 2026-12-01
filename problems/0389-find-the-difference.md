@@ -1,6 +1,6 @@
 # 389. Find the Difference
 
-**Difficulty:** Easy · **Topics:** Hash Table, Bit Manipulation, Sorting · **Status:** ✅ Solved (sorting) · 🟡 O(n) versions not written yet
+**Difficulty:** Easy · **Topics:** Hash Table, Bit Manipulation, Sorting · **Status:** ✅ Solved (sorting and O(n) sum) · XOR version optional
 **Link:** https://leetcode.com/problems/find-the-difference/
 
 ## Summary
@@ -22,7 +22,14 @@ class Solution:
 ## Complexity
 O(n log n) time.
 
-## To do: O(n) options
+## Solution 2: sum of character codes, O(n)
+```python
+class Solution:
+    def findTheDifference(self, s: str, t: str) -> str:
+        return chr(sum(ord(i) for i in t) - sum(ord(i) for i in s))
+```
+Every letter of `s` is also in `t`, so the difference of the totals is the extra letter's code.
+
+## Optional: other O(n) ways
 - **Count**: what does `Counter(t) - Counter(s)` leave behind?
-- **Sum**: subtract the `ord` total of `s` from that of `t`, then `chr()`.
 - **XOR**: `x ^ x == 0`, `x ^ 0 == x`, order doesn't matter. XOR the `ord` of every character in both strings. What's left? (Same trick: LC136.)

@@ -1,6 +1,6 @@
 # 258. Add Digits
 
-**Difficulty:** Easy · **Topics:** Math · **Status:** ✅ Solved (loop) · 🟡 O(1) formula not written yet
+**Difficulty:** Easy · **Topics:** Math · **Status:** ✅ Solved (loop and O(1) digital root)
 **Link:** https://leetcode.com/problems/add-digits/
 
 ## Summary
@@ -22,7 +22,17 @@ class Solution:
 ## Complexity
 O(log num) per pass, only a few passes.
 
-## To do: O(1), no loops (digital root)
-- Compare `num % 9` with `(digit sum) % 9` for a few numbers. What stays the same, and why? (Hint: `10 % 9 == 1`.)
-- `% 9` gives 0–8, but answers are 1–9 (or 0 for `num = 0`). Which digit has remainder 0 but isn't 0?
-- A common formula shifts by 1 before the mod and adds 1 back. Check it on 0, 9 and 18.
+## Solution 2: O(1) digital root
+```python
+class Solution:
+    def addDigits(self, num: int) -> int:
+        if num % 9:
+            return num % 9
+        elif num == 0:
+            return 0
+        else:
+            return 9
+```
+- `10 % 9 == 1`, so every power of 10 is ≡ 1 (mod 9) and a number has the same remainder mod 9 as its digit sum.
+- `% 9` gives 0–8; a remainder of 0 means the answer is 9, unless `num` is 0.
+- Branch-free version to try: `1 + (num - 1) % 9` for `num > 0`. Check why it works on 9 and 18.

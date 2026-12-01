@@ -1,6 +1,6 @@
 # 3105. Longest Strictly Increasing or Strictly Decreasing Subarray
 
-**Difficulty:** Easy · **Topics:** Array · **Status:** ✅ Solved (first version) · 🟡 refactor has one typo
+**Difficulty:** Easy · **Topics:** Array · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/
 
 ## Summary
@@ -26,16 +26,16 @@ class Solution:
         return maximum + 1
 ```
 
-## Latest refactor
+## Solution 2: neighbour pairs, run lengths counted in elements
 ```python
 class Solution:
     def longestMonotonicSubarray(self, nums: List[int]) -> int:
         increasing, decreasing, maximum = 1, 1, 1
         for i, j in zip(nums, nums[1:]):
-            if j-i > 0:
+            if j > i:
                 increasing += 1
                 decreasing = 1
-            elif j-1 < 0:
+            elif j < i:
                 increasing = 1
                 decreasing += 1
             else:
@@ -43,9 +43,7 @@ class Solution:
             maximum = max(maximum, increasing, decreasing)
         return maximum
 ```
-
-## To do
-- `j-1 < 0` is the digit 1, not `i`. Since `nums[i] >= 1`, it's never true, so `[3,2,1]` returns 1. Writing `j > i` / `j < i` avoids subtraction typos.
+Bugs on the way: `[0] + nums` padding created a fake first pair; `maximum` was overwritten instead of kept; typo `j-1 < 0` instead of `j-i < 0` (fixed by comparing directly).
 
 Tests: `[1]` → 1, `[1,2,3]` → 3, `[3,2,1,1]` → 3, `[1,4,3,3,2]` → 2.
 

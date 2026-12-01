@@ -9,22 +9,22 @@ Study log of LeetCode problems in Python. Each problem has one Markdown file wit
 | # | Title | Difficulty | Topics | Status |
 |---|---|---|---|---|
 | 22 | [Generate Parentheses](problems/0022-generate-parentheses.md) | Medium | Backtracking | ✅ |
-| 83 | [Remove Duplicates from Sorted List](problems/0083-remove-duplicates-from-sorted-list.md) | Easy | Linked List | 🟡 |
+| 83 | [Remove Duplicates from Sorted List](problems/0083-remove-duplicates-from-sorted-list.md) | Easy | Linked List | ✅ |
 | 171 | [Excel Sheet Column Number](problems/0171-excel-sheet-column-number.md) | Easy | Math, String | ✅ |
 | 190 | [Reverse Bits](problems/0190-reverse-bits.md) | Easy | Bit Manipulation | ✅ |
 | 202 | [Happy Number](problems/0202-happy-number.md) | Easy | Hash Set, Floyd's Cycle | ✅ |
-| 205 | [Isomorphic Strings](problems/0205-isomorphic-strings.md) | Easy | Hash Table | ✅ 🟡 |
+| 205 | [Isomorphic Strings](problems/0205-isomorphic-strings.md) | Easy | Hash Table | ✅ |
 | 219 | [Contains Duplicate II](problems/0219-contains-duplicate-ii.md) | Easy | Hash Table, Sliding Window | ✅ 🟡 |
-| 258 | [Add Digits](problems/0258-add-digits.md) | Easy | Math | ✅ 🟡 |
+| 258 | [Add Digits](problems/0258-add-digits.md) | Easy | Math | ✅ |
 | 326 | [Power of Three](problems/0326-power-of-three.md) | Easy | Math | ✅ |
 | 344 | [Reverse String](problems/0344-reverse-string.md) | Easy | Two Pointers | ✅ |
 | 367 | [Valid Perfect Square](problems/0367-valid-perfect-square.md) | Easy | Binary Search | ✅ |
 | 383 | [Ransom Note](problems/0383-ransom-note.md) | Easy | Counting | ✅ |
 | 387 | [First Unique Character in a String](problems/0387-first-unique-character-in-a-string.md) | Easy | Counting | ✅ |
-| 389 | [Find the Difference](problems/0389-find-the-difference.md) | Easy | Bit Manipulation, Counting | ✅ 🟡 |
-| 415 | [Add Strings](problems/0415-add-strings.md) | Easy | Simulation | ✅ 🟡 |
-| 463 | [Island Perimeter](problems/0463-island-perimeter.md) | Easy | Matrix | 🟡 |
-| 482 | [License Key Formatting](problems/0482-license-key-formatting.md) | Easy | String | ✅ 🟡 |
+| 389 | [Find the Difference](problems/0389-find-the-difference.md) | Easy | Bit Manipulation, Counting | ✅ |
+| 415 | [Add Strings](problems/0415-add-strings.md) | Easy | Simulation | ✅ |
+| 463 | [Island Perimeter](problems/0463-island-perimeter.md) | Easy | Matrix | ✅ |
+| 482 | [License Key Formatting](problems/0482-license-key-formatting.md) | Easy | String | ✅ |
 | 496 | [Next Greater Element I](problems/0496-next-greater-element-i.md) | Easy | Monotonic Stack | ✅ 🟡 |
 | 678 | [Valid Parenthesis String](problems/0678-valid-parenthesis-string.md) | Medium | Stack, Greedy | ✅ 🟡 |
 | 921 | [Minimum Add to Make Parentheses Valid](problems/0921-minimum-add-to-make-parentheses-valid.md) | Medium | Greedy | ✅ |
@@ -32,13 +32,13 @@ Study log of LeetCode problems in Python. Each problem has one Markdown file wit
 | 1201 | [Ugly Number III](problems/1201-ugly-number-iii.md) | Medium | Binary Search, Math | 🟡 |
 | 1352 | [Product of the Last K Numbers](problems/1352-product-of-the-last-k-numbers.md) | Medium | Design, Prefix Product | ✅ |
 | 1385 | [Find the Distance Value Between Two Arrays](problems/1385-find-the-distance-value-between-two-arrays.md) | Easy | Binary Search | ✅ |
-| 2333 | [Minimum Sum of Squared Difference](problems/2333-minimum-sum-of-squared-difference.md) | Medium | Greedy, Counting | 🟡 |
-| 2409 | [Count Days Spent Together](problems/2409-count-days-spent-together.md) | Easy | Math, String | 🟡 |
-| 2747 | [Count Zero Request Servers](problems/2747-count-zero-request-servers.md) | Medium | Sliding Window | 🟡 |
-| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.md) | Easy | Array | ✅ 🟡 |
-| 3364 | [Minimum Positive Sum Subarray](problems/3364-minimum-positive-sum-subarray.md) | Easy | Prefix Sum | ✅ 🟡 |
-| 3411 | [Maximum Subarray With Equal Products](problems/3411-maximum-subarray-with-equal-products.md) | Easy | Math, Number Theory | 🟡 |
-| 3693 | [Climbing Stairs II](problems/3693-climbing-stairs-ii.md) | Medium | Dynamic Programming | 🟡 |
+| 2333 | [Minimum Sum of Squared Difference](problems/2333-minimum-sum-of-squared-difference.md) | Medium | Greedy, Counting | ✅ |
+| 2409 | [Count Days Spent Together](problems/2409-count-days-spent-together.md) | Easy | Math, String | ✅ |
+| 2747 | [Count Zero Request Servers](problems/2747-count-zero-request-servers.md) | Medium | Sliding Window | ✅ |
+| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](problems/3105-longest-strictly-increasing-or-strictly-decreasing-subarray.md) | Easy | Array | ✅ |
+| 3364 | [Minimum Positive Sum Subarray](problems/3364-minimum-positive-sum-subarray.md) | Easy | Prefix Sum | ✅ |
+| 3411 | [Maximum Subarray With Equal Products](problems/3411-maximum-subarray-with-equal-products.md) | Easy | Math, Number Theory | ✅ |
+| 3693 | [Climbing Stairs II](problems/3693-climbing-stairs-ii.md) | Medium | Dynamic Programming | ✅ |
 
 ## Patterns learned
 

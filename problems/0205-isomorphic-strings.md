@@ -1,6 +1,6 @@
 # 205. Isomorphic Strings
 
-**Difficulty:** Easy · **Topics:** Hash Table, String · **Status:** ✅ Solved · 🟡 set one-liner not written yet
+**Difficulty:** Easy · **Topics:** Hash Table, String · **Status:** ✅ Solved (two dicts and set one-liner)
 **Link:** https://leetcode.com/problems/isomorphic-strings/
 
 ## Summary
@@ -49,5 +49,13 @@ Time O(n), space O(alphabet).
 - `zip(s, t)` instead of `enumerate` + indexing.
 - Two dicts (`s→t`, `t→s`) in one pass: new on both sides → record; both mapped and agreeing → continue; anything else → False.
 
-## To do: set one-liner
-Compare the sizes of `set(s)`, `set(t)` and `set(zip(s, t))`. How must the three relate for a one-to-one mapping? Write it as one chained comparison.
+## Solution 2: set one-liner
+```python
+class Solution:
+    def isIsomorphic(self, s: str, t: str) -> bool:
+        return True if len(set(s)) == len(set(t)) == len(set(zip(s,t))) else False
+```
+- More pairs than distinct `s` chars → one `s` char maps to two `t` chars.
+- More pairs than distinct `t` chars → two `s` chars map to one `t` char.
+- Polish: drop `True if ... else False` and return the comparison itself.
+- Elegant, but three passes and no early exit; the dict loop is the interview answer.

@@ -1,6 +1,6 @@
 # 2747. Count Zero Request Servers
 
-**Difficulty:** Medium · **Topics:** Sliding Window, Sorting, Hash Table · **Status:** 🟡 Unfinished (one comparison left)
+**Difficulty:** Medium · **Topics:** Sliding Window, Sorting, Hash Table · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/count-zero-request-servers/
 
 ## Summary
@@ -9,7 +9,7 @@ For each query time `q`, count servers with no request in `[q - x, q]`.
 ## First instinct
 Grouped logs by time and summed counts over `range(q-x, q+1)` per query. Problems: returned `x * n - logs_sum` (slots, not servers), counted logs instead of distinct servers, and O(Q·x) time.
 
-## Latest attempt: offline queries + two pointers
+## Final solution: offline queries + two pointers
 ```python
 from collections import defaultdict
 
@@ -35,7 +35,7 @@ class Solution:
                 right += 1
 
             # shrink: drop logs older than q - x
-            while left < right and logs[left][1] >= q-x:
+            while left < right and logs[left][1] < q-x:
                 server = logs[left][0]
                 count[server] -= 1
                 if count[server] == 0:
@@ -47,8 +47,7 @@ class Solution:
         return res
 ```
 
-## To do
-- Shrink comparison is reversed: `>=` keeps removing logs that are **inside** the window and stops at the first too-old one. Which comparison means "before the window starts"? A log exactly at `q - x` must stay.
+Last bug fixed: the shrink comparison was reversed (`>= q-x`). It must remove logs **before** the window, and a log exactly at `q - x` stays.
 
 Tests:
 | n | logs | x | queries | expected |

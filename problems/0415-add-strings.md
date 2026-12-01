@@ -1,6 +1,6 @@
 # 415. Add Strings
 
-**Difficulty:** Easy · **Topics:** Math, String, Simulation · **Status:** ✅ Solved (slicing version) · 🟡 index-pointer version unfinished
+**Difficulty:** Easy · **Topics:** Math, String, Simulation · **Status:** ✅ Solved (slicing and index-pointer versions)
 **Link:** https://leetcode.com/problems/add-strings/
 
 ## Summary
@@ -31,27 +31,22 @@ class Solution:
 ```
 Correct, but `num1[1:]` copies the remaining string every step, so O(n²).
 
-## Latest attempt: index pointers
+## Solution 2: index pointers, O(max(n, m))
 ```python
 class Solution:
     def addStrings(self, num1: str, num2: str) -> str:
         res = []
-        i, j, carry = len(num1), len(num2), 0
-        while num1 or num2 or carry:
-            a = num1[i] if i < len(num1) else 0
-            b = num2[j] if j < len(num2) else 0
-            carry, d = divmod(int(a) + int(b) + carry, 10)
-            res.append(d)
+        i, j, carry = len(num1)-1, len(num2)-1, 0
+        while i >= 0 or j >= 0 or carry:
+            a = int(num1[i]) if i >= 0 else 0
+            b = int(num2[j]) if j >= 0 else 0
+            carry, d = divmod(a + b + carry, 10)
+            res.append(str(d))
             i -= 1
             j -= 1
         return "".join(res[::-1])
 ```
-
-## To do
-- Start index is one past the end. Where is the last digit?
-- Guard checks the wrong side. `i` moves left; negative indices silently wrap in Python.
-- Loop condition uses strings that no longer shrink. What actually moves now?
-- `join` needs strings, not ints.
+Bugs fixed on the way: start index was one past the end; guard checked `i < len` (negative indices silently wrap); loop condition used strings that no longer shrank; `join` got ints.
 
 Tests: `"0"+"0"` → `"0"`, `"11"+"123"` → `"134"`, `"456"+"77"` → `"533"`, `"999"+"1"` → `"1000"`.
 

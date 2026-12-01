@@ -1,6 +1,6 @@
 # 482. License Key Formatting
 
-**Difficulty:** Easy · **Topics:** String · **Status:** ✅ Solved (reverse version) · 🟡 `join` version unfinished
+**Difficulty:** Easy · **Topics:** String · **Status:** ✅ Solved (reverse and `join` versions)
 **Link:** https://leetcode.com/problems/license-key-formatting/
 
 ## Summary
@@ -31,8 +31,19 @@ class Solution:
 ```
 `"2-5g-3-J"`, k=2 returns `"5G-3J"`, expected `"2-5G-3J"`.
 
-## To do
-Build one list of groups, starting with `s[:first]` only when `first` is non-zero, then `"-".join(groups)`. Starting with `[""]` when `first == 0` would add a leading dash.
+## Solution 2: groups + `"-".join`
+```python
+class Solution:
+    def licenseKeyFormatting(self, s: str, k: int) -> str:
+        s = s.replace("-", "").upper()
+        n = len(s)
+        # leading n%k characters
+        first = n%k
+        groups = [s[:first]] if first else []
+        groups += [s[i:i+k] for i in range(first, n, k)]
+        return "-".join(groups)
+```
+Starting with `[""]` when `first == 0` would add a leading dash, hence the conditional.
 
 Tests: `"5F3Z-2e-9-w"`/4 → `"5F3Z-2E9W"`, `"2-5g-3-J"`/2 → `"2-5G-3J"`, `"---"`/3 → `""`, `"a"`/2 → `"A"`.
 

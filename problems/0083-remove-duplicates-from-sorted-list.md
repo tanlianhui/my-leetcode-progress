@@ -1,6 +1,6 @@
 # 83. Remove Duplicates from Sorted List
 
-**Difficulty:** Easy · **Topics:** Linked List · **Status:** 🟡 Unfinished (regression in latest version)
+**Difficulty:** Easy · **Topics:** Linked List · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/remove-duplicates-from-sorted-list/
 
 ## Summary
@@ -21,7 +21,7 @@ class Solution:
 ```
 Problems: moved `head` itself (lost the start), `while True` never ended, no advance when values differ, `head.val` truthiness fails for value 0, crashed on empty input.
 
-### Latest attempt
+### Attempt 2 (regression: dropped the `else`)
 ```python
 class Solution:
     def deleteDuplicates(self, head: ListNode | None) -> ListNode | None:
@@ -35,13 +35,27 @@ class Solution:
         return head
 ```
 
-## To do
-- `cur` advances after **every** removal. After unlinking, `cur.next` is a new node that hasn't been compared yet. `[1,1,1]` returns `[1,1]`. An earlier version had the right fix: what was it?
-- Early-return guard isn't needed; the loop handles empty and single-node lists.
+`cur` advanced after every removal, so `[1,1,1]` returned `[1,1]`.
+
+## Final solution
+```python
+class Solution:
+    def deleteDuplicates(self, head: ListNode | None) -> ListNode | None:
+        cur = head
+        while cur and cur.next:
+            if cur.next and cur.val == cur.next.val:  # change cur.next
+                cur.next = cur.next.next
+            else:
+                cur = cur.next
+        return head
+```
+- After unlinking, `cur` stays put: the new `cur.next` hasn't been compared yet.
+- `while cur and cur.next` handles empty and single-node lists, so no early-return guard.
+- Polish: `cur.next and` inside the `if` is now redundant.
 
 Tests: `[]`, `[1,1,1]` → `[1]`, `[0,0,1]` → `[0,1]`, `[1,2,2,3,3]` → `[1,2,3]`.
 
-## Complexity (once fixed)
+## Complexity
 Time O(n), space O(1). No new nodes needed, just a second pointer.
 
 ## Notes

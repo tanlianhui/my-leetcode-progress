@@ -1,12 +1,12 @@
 # 463. Island Perimeter
 
-**Difficulty:** Easy · **Topics:** Array, Matrix · **Status:** 🟡 Unfinished (one loop bug)
+**Difficulty:** Easy · **Topics:** Array, Matrix · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/island-perimeter/
 
 ## Summary
 Grid of land (1) and water (0) with exactly one island. Return its perimeter.
 
-## Latest attempt
+## Attempt 1
 ```python
 class Solution:
     def islandPerimeter(self, grid: list[list[int]]) -> int:
@@ -29,9 +29,27 @@ class Solution:
 ```
 Example 1 returns 12, expected 16. `[[1],[1]]` raises `IndexError`.
 
-## To do
-- `for j in grid[i]` loops over cell **values** (0/1), not column indices. The second loop already does it right.
-- Remove the `print`s; swap the comments (first loop is vertical pairs); use `for row in grid:`; pick one style for "both are land".
+Bug: `for j in grid[i]` looped over cell **values** (0/1), not column indices.
+
+## Final solution
+```python
+class Solution:
+    def islandPerimeter(self, grid: list[list[int]]) -> int:
+        all_sides = sum(sum(i) for i in grid) * 4
+        neighbors = 0
+        # across rows
+        for i in range(len(grid)-1):
+            for j in range(len(grid[i])):
+                if grid[i][j] and grid[i+1][j]:
+                    neighbors += 1
+        # across columns
+        for row in grid:
+            for j in range(len(row)-1):
+                if row[j] and row[j+1]:
+                    neighbors += 1
+        return all_sides - neighbors * 2
+```
+Small nit left: the comments are swapped (the first loop counts vertical pairs).
 
 ## Approach
 4 sides per land cell, minus 2 for every pair of touching land cells. O(rows × cols), no DFS needed.
