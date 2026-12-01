@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Two Pointers, String · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/reverse-string/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 5 ms | 10.6% | 23.4 MB | 44.3% | 2026-11-04 | 1 |
+<!-- stats:end -->
+
 ## Summary
 Reverse a list of characters in place with O(1) extra memory.
 

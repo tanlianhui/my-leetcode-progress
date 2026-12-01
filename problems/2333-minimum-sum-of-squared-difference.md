@@ -3,6 +3,13 @@
 **Difficulty:** Medium · **Topics:** Greedy, Counting, Array · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/minimum-sum-of-squared-difference/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 152 ms | 53.7% | 38.8 MB | 34.0% | 2026-10-16 | 3 |
+<!-- stats:end -->
+
 ## Summary
 You may change elements of two arrays by ±1, up to `k1` and `k2` times in total. Minimise the sum of `(nums1[i] - nums2[i])²`.
 

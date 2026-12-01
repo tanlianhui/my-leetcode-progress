@@ -3,6 +3,13 @@
 **Difficulty:** Medium · **Topics:** Design, Prefix Product · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/product-of-the-last-k-numbers/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 137 ms | 39.0% | 33.1 MB | 99.9% | 2026-11-23 | 3 |
+<!-- stats:end -->
+
 ## Summary
 Design a stream with `add(num)` and `getProduct(k)` (product of the last `k` numbers).
 

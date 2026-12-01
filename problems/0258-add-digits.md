@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Math · **Status:** ✅ Solved (loop and O(1) digital root)
 **Link:** https://leetcode.com/problems/add-digits/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.1 MB | 86.8% | 2026-11-03 | 4 |
+<!-- stats:end -->
+
 ## Summary
 Repeatedly sum the digits of `num` until one digit remains.
 

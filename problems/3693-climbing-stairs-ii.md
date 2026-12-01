@@ -3,6 +3,13 @@
 **Difficulty:** Medium · **Topics:** Dynamic Programming · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/climbing-stairs-ii/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 779 ms | 18.2% | 33.3 MB | 71.7% | 2026-11-10 | 1 |
+<!-- stats:end -->
+
 ## Summary
 Steps 0..n. From step `i` you can jump 1, 2 or 3 steps; jumping to `j` costs `costs[j] + (j - i)²` (`costs` is 1-indexed in the statement). Find the minimum cost to reach step `n`.
 

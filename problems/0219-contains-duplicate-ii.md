@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Hash Table, Sliding Window · **Status:** ✅ Solved · 🟡 sliding-window version not written yet
 **Link:** https://leetcode.com/problems/contains-duplicate-ii/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 53 ms | 66.6% | 39.2 MB | 60.0% | 2026-11-03 | 6 |
+<!-- stats:end -->
+
 ## Summary
 Are there two equal values at indices at most `k` apart?
 

@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Math, String · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/excel-sheet-column-number/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.3 MB | 26.8% | 2026-11-03 | 4 |
+<!-- stats:end -->
+
 ## Summary
 Convert an Excel column title (`"A"`, `"AB"`, `"ZY"`) to its column number.
 

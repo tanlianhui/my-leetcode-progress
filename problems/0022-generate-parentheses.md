@@ -3,6 +3,13 @@
 **Difficulty:** Medium · **Topics:** Backtracking, String · **Status:** ✅ Solved (final code written by Claude on request)
 **Link:** https://leetcode.com/problems/generate-parentheses/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.4 MB | 64.8% | 2026-10-05 | 1 |
+<!-- stats:end -->
+
 ## Summary
 Given `n`, return every well-formed string made of `n` pairs of parentheses.
 

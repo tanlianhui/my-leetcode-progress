@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Hash Table, Bit Manipulation, Sorting · **Status:** ✅ Solved (sorting and O(n) sum) · XOR version optional
 **Link:** https://leetcode.com/problems/find-the-difference/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 1 ms | 71.4% | 19.2 MB | 37.0% | 2026-11-05 | 2 |
+<!-- stats:end -->
+
 ## Summary
 `t` is `s` shuffled plus one extra letter. Return the extra letter.
 

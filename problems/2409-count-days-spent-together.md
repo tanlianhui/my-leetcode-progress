@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Math, String · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/count-days-spent-together/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.2 MB | 48.3% | 2026-10-26 | 2 |
+<!-- stats:end -->
+
 ## Summary
 Two people are in a city between `"MM-DD"` dates (inclusive). Count the days they overlap, in a non-leap year.
 

@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Hash Table, Counting · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/ransom-note/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 15 ms | 86.8% | 19.7 MB | 26.8% | 2026-11-04 | 3 |
+<!-- stats:end -->
+
 ## Summary
 Can `ransomNote` be built from the letters of `magazine`, using each letter once?
 

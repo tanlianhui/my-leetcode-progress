@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Math, String, Simulation · **Status:** ✅ Solved (slicing and index-pointer versions)
 **Link:** https://leetcode.com/problems/add-strings/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 4 ms | 78.7% | 19.5 MB | 20.8% | 2026-11-05 | 3 |
+<!-- stats:end -->
+
 ## Summary
 Add two non-negative integers given as strings, without converting them to ints directly.
 

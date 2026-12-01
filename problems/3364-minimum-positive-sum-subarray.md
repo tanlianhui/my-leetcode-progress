@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Prefix Sum, Sliding Window · **Status:** ✅ Solved (brute force and prefix sums)
 **Link:** https://leetcode.com/problems/minimum-positive-sum-subarray/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 15 ms | 85.7% | 19.3 MB | 31.3% | 2026-11-16 | 4 |
+<!-- stats:end -->
+
 ## Summary
 Among subarrays with length between `l` and `r` and sum > 0, return the smallest sum, or -1.
 

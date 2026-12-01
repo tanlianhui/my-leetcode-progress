@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Hash Table, String · **Status:** ✅ Solved (two dicts and set one-liner)
 **Link:** https://leetcode.com/problems/isomorphic-strings/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 2 ms | 96.3% | 19.1 MB | 76.8% | 2026-11-03 | 4 |
+<!-- stats:end -->
+
 ## Summary
 Can each character of `s` be replaced consistently (one-to-one) to get `t`?
 

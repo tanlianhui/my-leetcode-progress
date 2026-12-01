@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Array, Matrix · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/island-perimeter/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 29 ms | 83.1% | 19.5 MB | 73.0% | 2026-11-05 | 2 |
+<!-- stats:end -->
+
 ## Summary
 Grid of land (1) and water (0) with exactly one island. Return its perimeter.
 

@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Binary Search, Math · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/valid-perfect-square/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 1 ms | 25.3% | 19.3 MB | 7.7% | 2026-11-04 | 4 |
+<!-- stats:end -->
+
 ## Summary
 Is `num` a perfect square? No `sqrt`.
 

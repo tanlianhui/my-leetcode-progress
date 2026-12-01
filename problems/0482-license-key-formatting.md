@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** String · **Status:** ✅ Solved (reverse and `join` versions)
 **Link:** https://leetcode.com/problems/license-key-formatting/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 2 ms | 95.6% | 19.7 MB | 59.3% | 2026-11-05 | 3 |
+<!-- stats:end -->
+
 ## Summary
 Remove dashes, uppercase, and regroup into blocks of `k` from the right. The first group may be shorter.
 

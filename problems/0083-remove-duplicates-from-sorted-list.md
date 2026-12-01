@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Linked List · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/remove-duplicates-from-sorted-list/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.4 MB | 13.7% | 2026-11-03 | 3 |
+<!-- stats:end -->
+
 ## Summary
 Given a sorted linked list, delete duplicates so each value appears once.
 

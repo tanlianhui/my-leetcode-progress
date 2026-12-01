@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Monotonic Stack, Hash Table · **Status:** ✅ Solved (brute force) · 🟡 monotonic stack unfinished
 **Link:** https://leetcode.com/problems/next-greater-element-i/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 25 ms | 12.7% | 19.3 MB | 73.0% | 2026-11-09 | 1 |
+<!-- stats:end -->
+
 ## Summary
 For each value in `nums1`, find the first greater value to its right in `nums2`, or -1.
 

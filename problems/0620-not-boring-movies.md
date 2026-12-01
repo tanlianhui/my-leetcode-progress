@@ -1,0 +1,30 @@
+# 620. Not Boring Movies
+
+**Difficulty:** Easy · **Topics:** Database · **Status:** ✅ Solved
+**Link:** https://leetcode.com/problems/not-boring-movies/
+
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| MySQL | 213 ms | 99.8% | 0B | 100.0% | 2025-10-17 | 3 |
+<!-- stats:end -->
+
+## Summary
+_To add, in my own words._
+
+## Accepted solution
+```sql
+# Write your MySQL query statement below
+select *
+from cinema
+where description not like "%boring%"
+and id%2 = 1
+order by rating desc
+```
+
+## Complexity
+_To add._
+
+## Notes
+_To add._

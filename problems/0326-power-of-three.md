@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Math · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/power-of-three/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 18 ms | 55.6% | 19.4 MB | 15.3% | 2026-11-03 | 1 |
+<!-- stats:end -->
+
 ## Summary
 Return whether `n` is a power of 3.
 

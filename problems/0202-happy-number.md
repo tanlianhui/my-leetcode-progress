@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Hash Set, Math, Two Pointers · **Status:** ✅ Solved (set and Floyd)
 **Link:** https://leetcode.com/problems/happy-number/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.2 MB | 38.7% | 2026-11-03 | 7 |
+<!-- stats:end -->
+
 ## Summary
 Repeatedly replace a number with the sum of the squares of its digits. Happy if it reaches 1, not happy if it cycles.
 

@@ -1,0 +1,34 @@
+# 392. Is Subsequence
+
+**Difficulty:** Easy · **Topics:** Two Pointers, String, Dynamic Programming · **Status:** ✅ Solved
+**Link:** https://leetcode.com/problems/is-subsequence/
+
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.3 MB | 39.5% | 2026-06-16 | 3 |
+<!-- stats:end -->
+
+## Summary
+_To add, in my own words._
+
+## Accepted solution
+```python
+class Solution:
+    def isSubsequence(self, s: str, t: str) -> bool:
+        if s == "":
+            return True
+        if t == "":
+            return False
+        for letter in t:
+            if s == "": break
+            if letter == s[0]: s = s[1:]
+        return s == ""
+```
+
+## Complexity
+_To add._
+
+## Notes
+_To add._

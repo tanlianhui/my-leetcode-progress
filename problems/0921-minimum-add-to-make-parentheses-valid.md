@@ -3,6 +3,13 @@
 **Difficulty:** Medium · **Topics:** Greedy, String · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.1 MB | 83.4% | 2026-10-06 | 2 |
+<!-- stats:end -->
+
 ## Summary
 Return the fewest parentheses to insert so the string becomes valid.
 

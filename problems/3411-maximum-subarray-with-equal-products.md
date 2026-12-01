@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Math, Number Theory, Sliding Window · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/maximum-subarray-with-equal-products/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 29 ms | 45.8% | 19.1 MB | 82.1% | 2026-11-24 | 1 |
+<!-- stats:end -->
+
 ## Summary
 Longest contiguous subarray where `prod == lcm * gcd`.
 

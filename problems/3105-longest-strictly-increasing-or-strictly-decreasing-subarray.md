@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Array · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 1 ms | 80.9% | 19 MB | 91.4% | 2026-11-12 | 4 |
+<!-- stats:end -->
+
 ## Summary
 Length of the longest strictly increasing or strictly decreasing contiguous run.
 

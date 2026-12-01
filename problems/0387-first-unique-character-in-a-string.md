@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Hash Table, String, Counting · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/first-unique-character-in-a-string/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.6 MB | 60.8% | 2026-11-04 | 3 |
+<!-- stats:end -->
+
 ## Summary
 Return the index of the first character that appears only once, or -1.
 

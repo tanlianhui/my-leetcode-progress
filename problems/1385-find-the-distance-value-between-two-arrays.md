@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Array, Binary Search, Sorting · **Status:** ✅ Solved (two loops) · binary search optional
 **Link:** https://leetcode.com/problems/find-the-distance-value-between-two-arrays/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 17 ms | 60.3% | 19.1 MB | 90.7% | 2026-11-05 | 1 |
+<!-- stats:end -->
+
 ## Summary
 Count elements of `arr1` that have no element of `arr2` within distance `d`.
 

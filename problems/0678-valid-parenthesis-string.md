@@ -3,6 +3,13 @@
 **Difficulty:** Medium · **Topics:** Stack, Greedy, String · **Status:** ✅ Solved (two stacks) · 🟡 Way B (min/max range) unfinished
 **Link:** https://leetcode.com/problems/valid-parenthesis-string/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.2 MB | 58.1% | 2026-10-05 | 2 |
+<!-- stats:end -->
+
 ## Summary
 String of `(`, `)` and `*`. Each `*` can be `(`, `)` or empty. Return whether some choice makes the string balanced.
 

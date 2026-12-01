@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Bit Manipulation · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/reverse-bits/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 0 ms | 100.0% | 19.1 MB | 86.1% | 2026-11-03 | 5 |
+<!-- stats:end -->
+
 ## Summary
 Reverse the bits of a 32-bit integer.
 

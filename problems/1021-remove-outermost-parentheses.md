@@ -3,6 +3,13 @@
 **Difficulty:** Easy · **Topics:** Stack, String · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/remove-outermost-parentheses/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 1 ms | 82.1% | 19.1 MB | 97.8% | 2026-10-08 | 5 |
+<!-- stats:end -->
+
 ## Summary
 Split a valid parentheses string into its primitive parts and strip the outer pair from each.
 

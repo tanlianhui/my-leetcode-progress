@@ -3,6 +3,13 @@
 **Difficulty:** Medium · **Topics:** Sliding Window, Sorting, Hash Table · **Status:** ✅ Solved
 **Link:** https://leetcode.com/problems/count-zero-request-servers/
 
+<!-- stats:start -->
+## LeetCode stats (latest accepted submission)
+| Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
+|---|---|---|---|---|---|---|
+| Python3 | 177 ms | 31.9% | 69.4 MB | 56.0% | 2026-11-06 | 1 |
+<!-- stats:end -->
+
 ## Summary
 For each query time `q`, count servers with no request in `[q - x, q]`.
 
