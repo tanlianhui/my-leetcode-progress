@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 234 (161 Easy · 66 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 235 (161 Easy · 67 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -159,6 +159,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 2161 | [Partition Array According to Given Pivot](problems/2161-partition-array-according-to-given-pivot.md) | Medium | Array, Two Pointers, Simulation | 99.6% | 28.9% | ✅ |
 | 2196 | [Create Binary Tree From Descriptions](problems/2196-create-binary-tree-from-descriptions.md) | Medium | Array, Hash Table, Tree | 79.3% | 30.0% | ✅ |
 | 2243 | [Calculate Digit Sum of a String](problems/2243-calculate-digit-sum-of-a-string.md) | Easy | String, Simulation | 100.0% | 67.4% | ✅ |
+| 2256 | [Minimum Average Difference](problems/2256-minimum-average-difference.md) | Medium | Array, Prefix Sum | — | — | ✅ |
 | 2265 | [Count Nodes Equal to Average of Subtree](problems/2265-count-nodes-equal-to-average-of-subtree.md) | Medium | Tree, Depth-First Search, Binary Tree | 75.8% | 40.3% | ✅ |
 | 2266 | [Count Number of Texts](problems/2266-count-number-of-texts.md) | Medium | Hash Table, Math, String | 6.7% | 40.6% | ✅ |
 | 2269 | [Find the K-Beauty of a Number](problems/2269-find-the-k-beauty-of-a-number.md) | Easy | Math, String, Sliding Window | 100.0% | 35.2% | ✅ |
@@ -264,7 +265,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Fast & slow pointers (Floyd) | 202 |
 | Sliding window | 219, 2747 |
 | Binary search (indices or answer values) | 367, 1385, 1201 |
-| Prefix sums / products | 3364, 1352 |
+| Prefix sums / products | 3364, 1352, 2256 |
 | Monotonic stack | 496 |
 | Dynamic programming | 3693 |
 | Bit manipulation, XOR | 190, 389 |
