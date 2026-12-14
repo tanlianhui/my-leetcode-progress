@@ -164,7 +164,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 2265 | [Count Nodes Equal to Average of Subtree](problems/2265-count-nodes-equal-to-average-of-subtree.md) | Medium | Tree, Depth-First Search, Binary Tree | 75.8% | 40.3% | ✅ |
 | 2266 | [Count Number of Texts](problems/2266-count-number-of-texts.md) | Medium | Hash Table, Math, String | 6.7% | 40.6% | ✅ |
 | 2269 | [Find the K-Beauty of a Number](problems/2269-find-the-k-beauty-of-a-number.md) | Easy | Math, String, Sliding Window | 100.0% | 35.2% | ✅ |
-| 2295 | [Replace Elements in an Array](problems/2295-replace-elements-in-an-array.md) | Medium | Array, Hash Table, Simulation | 44.83% | 72.66% | ✅ |
+| 2295 | [Replace Elements in an Array](problems/2295-replace-elements-in-an-array.md) | Medium | Array, Hash Table, Simulation | 80.32% | 27.17% | ✅ |
 | 2333 | [Minimum Sum of Squared Difference](problems/2333-minimum-sum-of-squared-difference.md) | Medium | Greedy, Counting, Array | 53.7% | 34.0% | ✅ |
 | 2409 | [Count Days Spent Together](problems/2409-count-days-spent-together.md) | Easy | Math, String | 100.0% | 48.3% | ✅ |
 | 2515 | [Shortest Distance to Target String in a Circular Array](problems/2515-shortest-distance-to-target-string-in-a-circular-array.md) | Easy | Array, String | 100.0% | 24.8% | ✅ |

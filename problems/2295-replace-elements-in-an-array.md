@@ -7,7 +7,7 @@
 ## LeetCode stats (latest accepted submission)
 | Language | Runtime | Beats | Memory | Beats | Accepted on | Total submissions |
 |---|---|---|---|---|---|---|
-| Python3 | 72 ms | 44.83% | 67.46 MB | 72.66% | 2026-12-14 | — |
+| Python3 | 62 ms | 80.32% | 67.72 MB | 27.17% | 2026-12-14 | — |
 <!-- stats:end -->
 
 ## Summary
@@ -32,7 +32,7 @@ class Solution:
 ```
 What could be better: kept the dict correct after each replacement (the key trap), but rebuilt the array from a second dict at the end. That's an extra pass and O(n) extra memory. `d.pop(o1)` returns the index, so the two dict lines can merge.
 
-## Final solution
+### Attempt 2: in-place, one-liner dict update (accepted, 72 ms, beats 44.83%)
 ```python
 class Solution:
     def arrayChange(self, nums: list[int], operations: list[list[int]]) -> list[int]:
@@ -43,14 +43,28 @@ class Solution:
         return nums
 ```
 
+### Attempt 3: `KeyError`
+Split into `idx = d.pop(o1)` but dropped the `d[o2] = idx` part, so `new` was never registered. A later operation on it (`[1, 3]` then `[3, 5]`) failed with `KeyError: 3`.
+
+## Final solution
+```python
+class Solution:
+    def arrayChange(self, nums: list[int], operations: list[list[int]]) -> list[int]:
+        d = {v:i for i, v in enumerate(nums)}
+        for o1, o2 in operations:
+            idx = d.pop(o1)
+            d[o2] = idx
+            nums[idx] = o2
+        return nums
+```
+
 ## Complexity
 Time O(n + m), space O(n) for the dict.
 
 ## Notes
 - `list.index` is O(n) per lookup; a value → index dict makes it O(1). Works because values are distinct.
 - After replacing, move the index from the old key to the new key so later operations on `new` still work.
-- `dict.pop(key)` returns the removed value.
+- `dict.pop(key)` returns the removed value. When splitting `d[new] = d.pop(old)`, keep both halves: remove old key *and* register new key.
 - Write into `nums` during the loop instead of rebuilding it afterwards.
 
 ## To do
-- Optional: `idx = d.pop(o1)` then use `idx` twice to save one lookup.
