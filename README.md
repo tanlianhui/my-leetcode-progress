@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 235 (161 Easy · 67 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 237 (162 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -140,6 +140,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 1752 | [Check if Array Is Sorted and Rotated](problems/1752-check-if-array-is-sorted-and-rotated.md) | Easy | Array | 100.0% | 8.2% | ✅ |
 | 1757 | [Recyclable and Low Fat Products](problems/1757-recyclable-and-low-fat-products.md) | Easy | Database | 90.7% | 100.0% | ✅ |
 | 1833 | [Maximum Ice Cream Bars](problems/1833-maximum-ice-cream-bars.md) | Medium | Array, Greedy, Sorting | 75.6% | 40.1% | ✅ |
+| 1844 | [Replace All Digits with Characters](problems/1844-replace-all-digits-with-characters.md) | Easy | String | 100.0% | 61.95% | ✅ |
 | 1848 | [Minimum Distance to the Target Element](problems/1848-minimum-distance-to-the-target-element.md) | Easy | Array | 100.0% | 53.4% | ✅ |
 | 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](problems/1886-determine-whether-matrix-can-be-obtained-by-rotation.md) | Easy | Array, Matrix | 1.6% | 14.2% | ✅ |
 | 1927 | [Sum Game](problems/1927-sum-game.md) | Medium | Math, String, Greedy | 96.1% | 6.8% | ✅ |
@@ -163,6 +164,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 2265 | [Count Nodes Equal to Average of Subtree](problems/2265-count-nodes-equal-to-average-of-subtree.md) | Medium | Tree, Depth-First Search, Binary Tree | 75.8% | 40.3% | ✅ |
 | 2266 | [Count Number of Texts](problems/2266-count-number-of-texts.md) | Medium | Hash Table, Math, String | 6.7% | 40.6% | ✅ |
 | 2269 | [Find the K-Beauty of a Number](problems/2269-find-the-k-beauty-of-a-number.md) | Easy | Math, String, Sliding Window | 100.0% | 35.2% | ✅ |
+| 2295 | [Replace Elements in an Array](problems/2295-replace-elements-in-an-array.md) | Medium | Array, Hash Table, Simulation | 44.83% | 72.66% | ✅ |
 | 2333 | [Minimum Sum of Squared Difference](problems/2333-minimum-sum-of-squared-difference.md) | Medium | Greedy, Counting, Array | 53.7% | 34.0% | ✅ |
 | 2409 | [Count Days Spent Together](problems/2409-count-days-spent-together.md) | Easy | Math, String | 100.0% | 48.3% | ✅ |
 | 2515 | [Shortest Distance to Target String in a Circular Array](problems/2515-shortest-distance-to-target-string-in-a-circular-array.md) | Easy | Array, String | 100.0% | 24.8% | ✅ |
@@ -260,7 +262,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Counter / balance for parentheses | 921, 1021, 678 |
 | Stack of indices | 678 |
 | Backtracking with pruning | 22 |
-| Counting array / hash map | 383, 387, 389, 2333 |
+| Counting array / hash map | 383, 387, 389, 2333, 2295 |
 | Two pointers | 344, 83 |
 | Fast & slow pointers (Floyd) | 202 |
 | Sliding window | 219, 2747 |
