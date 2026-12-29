@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 238 (163 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 239 (164 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -245,6 +245,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](problems/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.md) | Medium | Math, String, Prefix Sum | 23.5% | 67.7% | ✅ |
 | 3783 | [Mirror Distance of an Integer](problems/3783-mirror-distance-of-an-integer.md) | Easy | Math | 100.0% | 28.6% | ✅ |
 | 3838 | [Weighted Word Mapping](problems/3838-weighted-word-mapping.md) | Easy | Array, String, Simulation | 99.6% | 15.1% | ✅ |
+| 3842 | [Toggle Light Bulbs](problems/3842-toggle-light-bulbs.md) | Easy | Array, Hash Table, Simulation, Sorting | 86.84% | 8.65% | ✅ |
 | 3867 | [Sum of GCD of Formed Pairs](problems/3867-sum-of-gcd-of-formed-pairs.md) | Medium | Array, Math, Two Pointers | 81.3% | 5.8% | ✅ |
 | 3870 | [Count Commas in Range](problems/3870-count-commas-in-range.md) | Easy | Math | 100.0% | 31.7% | ✅ |
 | 3871 | [Count Commas in Range II](problems/3871-count-commas-in-range-ii.md) | Medium | Math | 100.0% | 38.8% | ✅ |
@@ -271,7 +272,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Prefix sums / products | 3364, 1352, 2256 |
 | Monotonic stack | 496 |
 | Dynamic programming | 3693 |
-| Bit manipulation, XOR | 190, 389 |
+| Bit manipulation, XOR | 190, 389, 3842 (set `^`) |
 | Math tricks (Horner, digital root, inclusion–exclusion) | 171, 258, 326, 1201 |
 
 ## Recurring mistakes to watch
