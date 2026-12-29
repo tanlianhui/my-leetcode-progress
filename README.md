@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 240 (165 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 241 (166 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -144,6 +144,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 1848 | [Minimum Distance to the Target Element](problems/1848-minimum-distance-to-the-target-element.md) | Easy | Array | 100.0% | 53.4% | ✅ |
 | 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](problems/1886-determine-whether-matrix-can-be-obtained-by-rotation.md) | Easy | Array, Matrix | 1.6% | 14.2% | ✅ |
 | 1927 | [Sum Game](problems/1927-sum-game.md) | Medium | Math, String, Greedy | 96.1% | 6.8% | ✅ |
+| 1961 | [Check If String Is a Prefix of Array](problems/1961-check-if-string-is-a-prefix-of-array.md) | Easy | Array, Two Pointers, String | 100.0% | 28.62% | ✅ |
 | 1967 | [Number of Strings That Appear as Substrings in Word](problems/1967-number-of-strings-that-appear-as-substrings-in-word.md) | Easy | Array, String | 7.9% | 30.6% | ✅ |
 | 1979 | [Find Greatest Common Divisor of Array](problems/1979-find-greatest-common-divisor-of-array.md) | Easy | Array, Math, Number Theory | 100.0% | 21.5% | ✅ |
 | 2029 | [Stone Game IX](problems/2029-stone-game-ix.md) | Medium | Array, Math, Greedy | 83.0% | 8.2% | ✅ |
@@ -266,7 +267,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Stack of indices | 678 |
 | Backtracking with pruning | 22 |
 | Counting array / hash map | 383, 387, 389, 2333, 2295, 3545 |
-| Two pointers | 344, 83 |
+| Two pointers | 344, 83, 1961 |
 | Fast & slow pointers (Floyd) | 202 |
 | Sliding window | 219, 2747 |
 | Binary search (indices or answer values) | 367, 1385, 1201 |
@@ -283,6 +284,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 - Loop variable confusion: iterating values when indices were meant (`for j in row`), comparing an index with a time.
 - Typos that still run: `j-1` vs `j-i`, `** d` vs `** 2`.
 - O(n) operations hidden in loops: `list.remove`, `x in list`, slicing.
+- Falling off the end of a `-> bool` function returns `None`; add the final `return`.
 - Negative slice bounds: `[:len - k]` with `k > len` slices from the end instead of giving nothing.
 - Tests that only cover the "best answer starts at index 0" case.
 
