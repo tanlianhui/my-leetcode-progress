@@ -1,6 +1,6 @@
 # 3894. Traffic Signal Color
 
-**Difficulty:** Easy · **Topics:** Math · **Status:** ✅
+**Difficulty:** Easy · **Topics:** Math, String, Simulation · **Status:** ✅
 **Link:** https://leetcode.com/problems/traffic-signal-color/
 
 <!-- stats:start -->

@@ -1,6 +1,6 @@
 # 3842. Toggle Light Bulbs
 
-**Difficulty:** Easy · **Topics:** Array, Hash Table, Simulation, Sorting · **Status:** ✅
+**Difficulty:** Easy · **Topics:** Array, Hash Table, Sorting, Simulation · **Status:** ✅
 **Link:** https://leetcode.com/problems/toggle-light-bulbs/
 
 <!-- stats:start -->

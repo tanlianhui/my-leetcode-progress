@@ -245,13 +245,13 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 3756 | [Concatenate Non-Zero Digits and Multiply by Sum II](problems/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.md) | Medium | Math, String, Prefix Sum | 23.5% | 67.7% | ✅ |
 | 3783 | [Mirror Distance of an Integer](problems/3783-mirror-distance-of-an-integer.md) | Easy | Math | 100.0% | 28.6% | ✅ |
 | 3838 | [Weighted Word Mapping](problems/3838-weighted-word-mapping.md) | Easy | Array, String, Simulation | 99.6% | 15.1% | ✅ |
-| 3842 | [Toggle Light Bulbs](problems/3842-toggle-light-bulbs.md) | Easy | Array, Hash Table, Simulation, Sorting | 86.84% | 8.65% | ✅ |
+| 3842 | [Toggle Light Bulbs](problems/3842-toggle-light-bulbs.md) | Easy | Array, Hash Table, Sorting, Simulation | 86.84% | 8.65% | ✅ |
 | 3867 | [Sum of GCD of Formed Pairs](problems/3867-sum-of-gcd-of-formed-pairs.md) | Medium | Array, Math, Two Pointers | 81.3% | 5.8% | ✅ |
 | 3870 | [Count Commas in Range](problems/3870-count-commas-in-range.md) | Easy | Math | 100.0% | 31.7% | ✅ |
 | 3871 | [Count Commas in Range II](problems/3871-count-commas-in-range-ii.md) | Medium | Math | 100.0% | 38.8% | ✅ |
 | 3875 | [Construct Uniform Parity Array I](problems/3875-construct-uniform-parity-array-i.md) | Easy | Array, Math | 100.0% | 6.6% | ✅ |
 | 3876 | [Construct Uniform Parity Array II](problems/3876-construct-uniform-parity-array-ii.md) | Medium | Array, Math | 97.6% | 52.6% | ✅ |
-| 3894 | [Traffic Signal Color](problems/3894-traffic-signal-color.md) | Easy | Math | 100.0% | 49.19% | ✅ |
+| 3894 | [Traffic Signal Color](problems/3894-traffic-signal-color.md) | Easy | Math, String, Simulation | 100.0% | 49.19% | ✅ |
 | 3903 | [Smallest Stable Index I](problems/3903-smallest-stable-index-i.md) | Easy | Array, Prefix Sum | 26.9% | 15.8% | ✅ |
 | 3904 | [Smallest Stable Index II](problems/3904-smallest-stable-index-ii.md) | Medium | Array, Prefix Sum | 54.6% | 8.8% | ✅ |
 | 3954 | [Sum of Compatible Numbers in Range I](problems/3954-sum-of-compatible-numbers-in-range-i.md) | Easy | Dynamic Programming, Bit Manipulation, Enumeration | 52.1% | 32.9% | ✅ |
