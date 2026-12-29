@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 237 (162 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 238 (163 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -219,6 +219,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 3517 | [Smallest Palindromic Rearrangement I](problems/3517-smallest-palindromic-rearrangement-i.md) | Medium | String, Sorting, Counting Sort | 55.3% | 93.7% | ✅ |
 | 3532 | [Path Existence Queries in a Graph I](problems/3532-path-existence-queries-in-a-graph-i.md) | Medium | Array, Hash Table, Binary Search | 76.8% | 92.3% | ✅ |
 | 3536 | [Maximum Product of Two Digits](problems/3536-maximum-product-of-two-digits.md) | Easy | Math, Sorting | 100.0% | 65.7% | ✅ |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](problems/3545-minimum-deletions-for-at-most-k-distinct-characters.md) | Easy | Hash Table, String, Greedy, Sorting, Counting | 63.41% | 19.54% | ✅ |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](problems/3550-smallest-index-with-digit-sum-equal-to-index.md) | Easy | Array, Math | 100.0% | 46.6% | ✅ |
 | 3558 | [Number of Ways to Assign Edge Weights I](problems/3558-number-of-ways-to-assign-edge-weights-i.md) | Medium | Math, Tree, Depth-First Search | 27.7% | 13.3% | ✅ |
 | 3612 | [Process String with Special Operations I](problems/3612-process-string-with-special-operations-i.md) | Medium | String, Simulation | 71.1% | 73.0% | ✅ |
@@ -262,7 +263,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Counter / balance for parentheses | 921, 1021, 678 |
 | Stack of indices | 678 |
 | Backtracking with pruning | 22 |
-| Counting array / hash map | 383, 387, 389, 2333, 2295 |
+| Counting array / hash map | 383, 387, 389, 2333, 2295, 3545 |
 | Two pointers | 344, 83 |
 | Fast & slow pointers (Floyd) | 202 |
 | Sliding window | 219, 2747 |
@@ -280,6 +281,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 - Loop variable confusion: iterating values when indices were meant (`for j in row`), comparing an index with a time.
 - Typos that still run: `j-1` vs `j-i`, `** d` vs `** 2`.
 - O(n) operations hidden in loops: `list.remove`, `x in list`, slicing.
+- Negative slice bounds: `[:len - k]` with `k > len` slices from the end instead of giving nothing.
 - Tests that only cover the "best answer starts at index 0" case.
 
 ## Adding a new problem
