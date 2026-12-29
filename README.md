@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 239 (164 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 240 (165 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -251,6 +251,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 3871 | [Count Commas in Range II](problems/3871-count-commas-in-range-ii.md) | Medium | Math | 100.0% | 38.8% | ✅ |
 | 3875 | [Construct Uniform Parity Array I](problems/3875-construct-uniform-parity-array-i.md) | Easy | Array, Math | 100.0% | 6.6% | ✅ |
 | 3876 | [Construct Uniform Parity Array II](problems/3876-construct-uniform-parity-array-ii.md) | Medium | Array, Math | 97.6% | 52.6% | ✅ |
+| 3894 | [Traffic Signal Color](problems/3894-traffic-signal-color.md) | Easy | Math | 100.0% | 49.19% | ✅ |
 | 3903 | [Smallest Stable Index I](problems/3903-smallest-stable-index-i.md) | Easy | Array, Prefix Sum | 26.9% | 15.8% | ✅ |
 | 3904 | [Smallest Stable Index II](problems/3904-smallest-stable-index-ii.md) | Medium | Array, Prefix Sum | 54.6% | 8.8% | ✅ |
 | 3954 | [Sum of Compatible Numbers in Range I](problems/3954-sum-of-compatible-numbers-in-range-i.md) | Easy | Dynamic Programming, Bit Manipulation, Enumeration | 52.1% | 32.9% | ✅ |
