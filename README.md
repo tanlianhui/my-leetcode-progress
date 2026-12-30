@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 242 (166 Easy · 69 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 243 (166 Easy · 70 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -68,6 +68,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 268 | [Missing Number](problems/0268-missing-number.md) | Easy | Array, Hash Table, Math | 100.0% | 64.4% | ✅ |
 | 290 | [Word Pattern](problems/0290-word-pattern.md) | Easy | Hash Table, String | 100.0% | 39.8% | ✅ |
 | 292 | [Nim Game](problems/0292-nim-game.md) | Easy | Math, Brainteaser, Minimax | 100.0% | 57.2% | ✅ |
+| 319 | [Bulb Switcher](problems/0319-bulb-switcher.md) | Medium | Math, Brainteaser | 100.0% | 28.87% | ✅ |
 | 326 | [Power of Three](problems/0326-power-of-three.md) | Easy | Math | 55.6% | 15.3% | ✅ |
 | 338 | [Counting Bits](problems/0338-counting-bits.md) | Easy | Dynamic Programming, Bit Manipulation | 98.4% | 44.5% | ✅ |
 | 342 | [Power of Four](problems/0342-power-of-four.md) | Easy | Math, Bit Manipulation, Recursion | 100.0% | 13.6% | ✅ |
@@ -277,7 +278,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Monotonic stack | 496 |
 | Dynamic programming | 3693 |
 | Bit manipulation, XOR | 190, 389, 3842 (set `^`) |
-| Math tricks (Horner, digital root, inclusion–exclusion) | 171, 258, 326, 1201 |
+| Math tricks (Horner, digital root, inclusion–exclusion, divisor parity) | 171, 258, 326, 1201, 319 |
 
 ## Recurring mistakes to watch
 
