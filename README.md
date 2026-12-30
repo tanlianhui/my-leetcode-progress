@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 243 (166 Easy · 70 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 244 (166 Easy · 71 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -102,6 +102,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 620 | [Not Boring Movies](problems/0620-not-boring-movies.md) | Easy | Database | 99.8% | 100.0% | ✅ |
 | 628 | [Maximum Product of Three Numbers](problems/0628-maximum-product-of-three-numbers.md) | Easy | Array, Math, Sorting | 76.3% | 88.6% | ✅ |
 | 657 | [Robot Return to Origin](problems/0657-robot-return-to-origin.md) | Easy | String, Simulation | 100.0% | 62.2% | ✅ |
+| 672 | [Bulb Switcher II](problems/0672-bulb-switcher-ii.md) | Medium | Math, Bit Manipulation, Depth-First Search, Breadth-First Search | 100.0% | 34.25% | ✅ |
 | 678 | [Valid Parenthesis String](problems/0678-valid-parenthesis-string.md) | Medium | Stack, Greedy, String | 100.0% | 58.1% | ✅ 🟡 |
 | 746 | [Min Cost Climbing Stairs](problems/0746-min-cost-climbing-stairs.md) | Easy | Array, Dynamic Programming | 70.9% | 78.7% | ✅ |
 | 796 | [Rotate String](problems/0796-rotate-string.md) | Easy | String, String Matching | 100.0% | 31.2% | ✅ |
@@ -277,7 +278,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Interval reach sweep (Jump-Game style) | 3964 |
 | Monotonic stack | 496 |
 | Dynamic programming | 3693 |
-| Bit manipulation, XOR | 190, 389, 3842 (set `^`) |
+| Bit manipulation, XOR | 190, 389, 3842 (set `^`), 672 (button parity masks) |
 | Math tricks (Horner, digital root, inclusion–exclusion, divisor parity) | 171, 258, 326, 1201, 319 |
 
 ## Recurring mistakes to watch
