@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 241 (166 Easy · 68 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 242 (166 Easy · 69 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -257,6 +257,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 3904 | [Smallest Stable Index II](problems/3904-smallest-stable-index-ii.md) | Medium | Array, Prefix Sum | 54.6% | 8.8% | ✅ |
 | 3954 | [Sum of Compatible Numbers in Range I](problems/3954-sum-of-compatible-numbers-in-range-i.md) | Easy | Dynamic Programming, Bit Manipulation, Enumeration | 52.1% | 32.9% | ✅ |
 | 3963 | [Create Grid With Exactly One Path](problems/3963-create-grid-with-exactly-one-path.md) | Easy | — | 73.1% | 18.3% | ✅ |
+| 3964 | [Minimum Lights to Illuminate a Road](problems/3964-minimum-lights-to-illuminate-a-road.md) | Medium | Array, Prefix Sum | 24.14% | 60.30% | ✅ |
 <!-- index:end -->
 
 ## Patterns learned
@@ -272,6 +273,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | Sliding window | 219, 2747 |
 | Binary search (indices or answer values) | 367, 1385, 1201 |
 | Prefix sums / products | 3364, 1352, 2256 |
+| Interval reach sweep (Jump-Game style) | 3964 |
 | Monotonic stack | 496 |
 | Dynamic programming | 3693 |
 | Bit manipulation, XOR | 190, 389, 3842 (set `^`) |
@@ -284,6 +286,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 - Loop variable confusion: iterating values when indices were meant (`for j in row`), comparing an index with a time.
 - Typos that still run: `j-1` vs `j-i`, `** d` vs `** 2`.
 - O(n) operations hidden in loops: `list.remove`, `x in list`, slicing.
+- "Best per key" stored with `=` instead of `max`: a later, worse value overwrites a better one.
 - Falling off the end of a `-> bool` function returns `None`; add the final `return`.
 - Negative slice bounds: `[:len - k]` with `k > len` slices from the end instead of giving nothing.
 - Tests that only cover the "best answer starts at index 0" case.
