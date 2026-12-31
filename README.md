@@ -2,7 +2,7 @@
 
 Study log of LeetCode problems, mostly in Python (plus MySQL and Pandas). Each problem has one Markdown file with my accepted code, LeetCode runtime/memory stats, and, where I've written them, a summary, attempts, complexity, notes, and review hints from coaching sessions with Claude (hints only, no handed-out answers unless noted).
 
-**Solved:** 244 (166 Easy · 71 Medium · 7 Hard) · stats as of 2026-12-01
+**Solved:** 245 (167 Easy · 71 Medium · 7 Hard) · stats as of 2026-12-01
 
 For problems imported from LeetCode, the summary and complexity lines were drafted by Claude from my accepted code (complexity describes my code, not the optimal solution). Notes are mine to add.
 
@@ -141,6 +141,7 @@ To refresh stats and add new problems: run [`tools/export_snippet.js`](tools/exp
 | 1732 | [Find the Highest Altitude](problems/1732-find-the-highest-altitude.md) | Easy | Array, Prefix Sum | 100.0% | 6.7% | ✅ |
 | 1752 | [Check if Array Is Sorted and Rotated](problems/1752-check-if-array-is-sorted-and-rotated.md) | Easy | Array | 100.0% | 8.2% | ✅ |
 | 1757 | [Recyclable and Low Fat Products](problems/1757-recyclable-and-low-fat-products.md) | Easy | Database | 90.7% | 100.0% | ✅ |
+| 1791 | [Find Center of Star Graph](problems/1791-find-center-of-star-graph.md) | Easy | Graph Theory | 100.0% | 37.68% | ✅ |
 | 1833 | [Maximum Ice Cream Bars](problems/1833-maximum-ice-cream-bars.md) | Medium | Array, Greedy, Sorting | 75.6% | 40.1% | ✅ |
 | 1844 | [Replace All Digits with Characters](problems/1844-replace-all-digits-with-characters.md) | Easy | String | 100.0% | 61.95% | ✅ |
 | 1848 | [Minimum Distance to the Target Element](problems/1848-minimum-distance-to-the-target-element.md) | Easy | Array | 100.0% | 53.4% | ✅ |
